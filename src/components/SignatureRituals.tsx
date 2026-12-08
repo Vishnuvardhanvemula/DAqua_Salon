@@ -13,12 +13,12 @@ export function SignatureRituals() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal className="max-w-xl">
           <div className="flex items-center gap-3">
-            <span className="h-px w-7 bg-[#C8A45D]" />
-            <p className="eyebrow text-[#C8A45D]">Signature Hair Science</p>
+            <span className="h-px w-7 bg-[#BF994A]" />
+            <p className="eyebrow text-[#BF994A]">Signature Hair Science</p>
           </div>
           <h2 className="font-editorial mt-4 text-4xl font-normal sm:text-5xl">
             Hair Botox &amp;{" "}
-            <span className="italic text-[#E7D3A4]">Nanoplastia</span>
+            <span className="italic text-[#FAEA9A]">Nanoplastia</span>
           </h2>
           <p className="mt-4 text-sm leading-relaxed text-[#FAF8F5]/70">
             Two restorative philosophies crafted to quiet frizz, rebuild
@@ -26,13 +26,13 @@ export function SignatureRituals() {
           </p>
         </Reveal>
 
-        <div className="mt-12 space-y-16 sm:mt-16 sm:space-y-24">
+        <div className="mt-10 space-y-12 sm:mt-16 sm:space-y-24">
           {SIGNATURE_RITUALS.map((ritual, idx) => {
             const reversed = idx % 2 === 1;
             return (
               <article
                 key={ritual.id}
-                className="grid grid-cols-1 items-center gap-8 sm:gap-12 lg:grid-cols-12 lg:gap-16"
+                className="grid grid-cols-1 items-center gap-7 border-t border-white/10 pt-10 first:border-t-0 first:pt-0 sm:gap-12 lg:grid-cols-12 lg:gap-16 lg:border-t-0 lg:pt-0"
               >
                 <div
                   className={`lg:col-span-6 ${reversed ? "lg:order-2" : ""}`}
@@ -52,7 +52,7 @@ export function SignatureRituals() {
                   delayMs={120}
                   className={`lg:col-span-6 ${reversed ? "lg:order-1" : ""}`}
                 >
-                  <p className="eyebrow text-[#C8A45D]">{ritual.eyebrow}</p>
+                  <p className="eyebrow text-[#BF994A]">{ritual.eyebrow}</p>
                   <h3 className="font-editorial mt-3 text-3xl font-normal text-[#FAF8F5] sm:text-4xl">
                     {ritual.title}
                   </h3>
@@ -69,7 +69,7 @@ export function SignatureRituals() {
                   <div className="mt-8">
                     <Link
                       href="/contact"
-                      className="link-underline pb-1 text-[11px] font-medium uppercase tracking-[0.24em] text-[#E7D3A4] transition-colors hover:text-white"
+                      className="link-underline pb-1 text-[11px] font-medium uppercase tracking-[0.24em] text-[#FAEA9A] transition-colors hover:text-white"
                     >
                       <span>Book Consultation</span>
                       <ArrowUpRightIcon className="h-3.5 w-3.5" />

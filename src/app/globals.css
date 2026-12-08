@@ -7,8 +7,8 @@
   --bg-charcoal: #161616;
   --text-primary: #141414;
   --text-muted: #5c574f;
-  --accent-gold: #c8a45d;
-  --accent-gold-light: #e7d3a4;
+  --accent-gold: #BF994A;
+  --accent-gold-light: #FAEA9A;
   --border-hairline: rgba(20, 20, 20, 0.1);
 }
 
@@ -139,5 +139,5 @@ body {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #c8a45d;
+  background: #BF994A;
 }

@@ -75,7 +75,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${bodoniModa.variable} ${manrope.variable} scroll-smooth antialiased`}
     >
-      <body className="min-h-screen bg-[#FAF8F5] text-[#141414] font-sans selection:bg-[#C8A45D]/25 selection:text-[#141414]">
+      <body className="min-h-screen bg-[#FAF8F5] text-[#141414] font-sans selection:bg-[#BF994A]/25 selection:text-[#141414]">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(salonJsonLd) }}

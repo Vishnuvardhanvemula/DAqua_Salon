@@ -14,19 +14,19 @@ export function FaqAndReviews() {
         {/* Editorial Pull-Quote Testimonials */}
         <Reveal className="border-b border-[#141414]/10 pb-14 sm:pb-20">
           <div className="flex items-center gap-3">
-            <span className="h-px w-7 bg-[#C8A45D]" />
-            <p className="eyebrow text-[#8C6D32]">Guest Reflections</p>
+            <span className="h-px w-7 bg-[#BF994A]" />
+            <p className="eyebrow text-[#80622F]">Guest Reflections</p>
           </div>
           <h2 className="font-editorial mt-4 text-3xl font-normal text-[#141414] sm:text-5xl">
             Words From Women Across{" "}
-            <span className="italic text-[#8C6D32]">Hennur &amp; Bengaluru</span>
+            <span className="italic text-[#80622F]">Hennur &amp; Bengaluru</span>
           </h2>
 
-          <div className="mt-10 grid grid-cols-1 gap-10 sm:mt-14 lg:grid-cols-3 lg:gap-0 lg:divide-x lg:divide-[#141414]/10">
+          <div className="mt-10 grid grid-cols-1 divide-y divide-[#141414]/10 sm:mt-14 lg:grid-cols-3 lg:divide-y-0 lg:divide-x lg:divide-[#141414]/10">
             {TESTIMONIALS.map((item, idx) => (
               <blockquote
                 key={item.author}
-                className={`flex flex-col justify-between ${
+                className={`flex flex-col justify-between py-8 first:pt-0 last:pb-0 lg:py-0 ${
                   idx === 0
                     ? "lg:pr-10"
                     : idx === 1
@@ -36,7 +36,7 @@ export function FaqAndReviews() {
               >
                 <div>
                   <span
-                    className="font-editorial block text-5xl leading-none text-[#C8A45D]/70"
+                    className="font-editorial block text-5xl leading-none text-[#BF994A]/70"
                     aria-hidden="true"
                   >
                     &ldquo;
@@ -49,7 +49,7 @@ export function FaqAndReviews() {
                   <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#141414]">
                     {item.author}
                   </p>
-                  <p className="mt-1 text-xs text-[#8C6D32]">{item.service}</p>
+                  <p className="mt-1 text-xs text-[#80622F]">{item.service}</p>
                 </div>
               </blockquote>
             ))}
@@ -60,12 +60,12 @@ export function FaqAndReviews() {
         <Reveal delayMs={100} className="mt-14 grid grid-cols-1 gap-8 sm:mt-20 sm:gap-10 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <div className="flex items-center gap-3">
-              <span className="h-px w-7 bg-[#C8A45D]" />
-              <p className="eyebrow text-[#8C6D32]">Good to Know</p>
+              <span className="h-px w-7 bg-[#BF994A]" />
+              <p className="eyebrow text-[#80622F]">Good to Know</p>
             </div>
             <h2 className="font-editorial mt-4 text-3xl font-normal text-[#141414] sm:text-4xl">
               Frequently Asked{" "}
-              <span className="italic text-[#8C6D32]">Questions</span>
+              <span className="italic text-[#80622F]">Questions</span>
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-[#5C574F]">
               Everything you need to know before your Hair Botox, Nanoplastia,
@@ -88,7 +88,7 @@ export function FaqAndReviews() {
                       {faq.question}
                     </span>
                     <ChevronDownIcon
-                      className={`h-5 w-5 shrink-0 text-[#8C6D32] transition-transform duration-300 ${
+                      className={`h-5 w-5 shrink-0 text-[#80622F] transition-transform duration-300 ${
                         isOpen ? "rotate-180" : ""
                       }`}
                     />

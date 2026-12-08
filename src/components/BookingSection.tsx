@@ -48,17 +48,17 @@ export function BookingSection() {
   }
 
   return (
-    <section id="book" className="bg-[#0D0D0D] py-16 text-[#FAF8F5] sm:py-24">
+    <section id="book" className="overflow-x-hidden bg-[#0D0D0D] py-16 text-[#FAF8F5] sm:py-24">
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-5 sm:gap-12 sm:px-8 lg:grid-cols-12 lg:gap-16">
         {/* Visit Us / Location Info */}
         <div className="lg:col-span-5">
           <div className="flex items-center gap-3">
-            <span className="h-px w-7 bg-[#C8A45D]" />
-            <p className="eyebrow text-[#C8A45D]">Visit The Studio</p>
+            <span className="h-px w-7 bg-[#BF994A]" />
+            <p className="eyebrow text-[#BF994A]">Visit The Studio</p>
           </div>
           <h2 className="font-editorial mt-4 text-3xl font-normal sm:text-5xl">
             Book Your{" "}
-            <span className="italic text-[#E7D3A4]">Appointment</span>
+            <span className="italic text-[#FAEA9A]">Appointment</span>
           </h2>
           <p className="mt-4 text-sm leading-relaxed text-[#FAF8F5]/75">
             Reserve your session via WhatsApp or call us directly. We are open
@@ -67,9 +67,9 @@ export function BookingSection() {
 
           <div className="mt-9 space-y-6 border-t border-white/10 pt-8 text-sm">
             <div className="flex items-start gap-3.5">
-              <MapPinIcon className="mt-1 h-4 w-4 shrink-0 text-[#C8A45D]" />
+              <MapPinIcon className="mt-1 h-4 w-4 shrink-0 text-[#BF994A]" />
               <div>
-                <p className="text-[11px] uppercase tracking-[0.2em] text-[#C8A45D]">
+                <p className="text-[11px] uppercase tracking-[0.2em] text-[#BF994A]">
                   Address
                 </p>
                 <p className="mt-1 leading-relaxed text-[#FAF8F5]/85">
@@ -79,7 +79,7 @@ export function BookingSection() {
                   href={SALON_INFO.mapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-2 inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.18em] text-[#E5CF9B] hover:underline"
+                  className="mt-2 inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.18em] text-[#FAEA9A] hover:underline"
                 >
                   <span>Open in Google Maps</span>
                   <ArrowUpRightIcon className="h-3.5 w-3.5" />
@@ -88,9 +88,9 @@ export function BookingSection() {
             </div>
 
             <div className="flex items-start gap-3.5">
-              <ClockIcon className="mt-1 h-4 w-4 shrink-0 text-[#C8A45D]" />
+              <ClockIcon className="mt-1 h-4 w-4 shrink-0 text-[#BF994A]" />
               <div>
-                <p className="text-[11px] uppercase tracking-[0.2em] text-[#C8A45D]">
+                <p className="text-[11px] uppercase tracking-[0.2em] text-[#BF994A]">
                   Opening Hours
                 </p>
                 <p className="mt-1 text-[#FAF8F5]/85">{SALON_INFO.hours}</p>
@@ -98,14 +98,14 @@ export function BookingSection() {
             </div>
 
             <div className="flex items-start gap-3.5">
-              <PhoneIcon className="mt-1 h-4 w-4 shrink-0 text-[#C8A45D]" />
+              <PhoneIcon className="mt-1 h-4 w-4 shrink-0 text-[#BF994A]" />
               <div>
-                <p className="text-[11px] uppercase tracking-[0.2em] text-[#C8A45D]">
+                <p className="text-[11px] uppercase tracking-[0.2em] text-[#BF994A]">
                   Phone &amp; WhatsApp
                 </p>
                 <a
                   href={SALON_INFO.phoneHref}
-                  className="mt-1 block text-base font-medium text-[#FAF8F5] hover:text-[#E5CF9B]"
+                  className="mt-1 block text-base font-medium text-[#FAF8F5] hover:text-[#FAEA9A]"
                 >
                   {SALON_INFO.phoneDisplay}
                 </a>
@@ -113,16 +113,16 @@ export function BookingSection() {
             </div>
 
             <div className="flex items-start gap-3.5">
-              <InstagramIcon className="mt-1 h-4 w-4 shrink-0 text-[#C8A45D]" />
+              <InstagramIcon className="mt-1 h-4 w-4 shrink-0 text-[#BF994A]" />
               <div>
-                <p className="text-[11px] uppercase tracking-[0.2em] text-[#C8A45D]">
+                <p className="text-[11px] uppercase tracking-[0.2em] text-[#BF994A]">
                   Instagram
                 </p>
                 <a
                   href={SALON_INFO.instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-1 inline-flex items-center gap-1.5 text-[#FAF8F5]/85 hover:text-[#E5CF9B]"
+                  className="mt-1 inline-flex items-center gap-1.5 text-[#FAF8F5]/85 hover:text-[#FAEA9A]"
                 >
                   <span>{SALON_INFO.instagramHandle}</span>
                   <ArrowUpRightIcon className="h-3.5 w-3.5" />
@@ -133,12 +133,12 @@ export function BookingSection() {
         </div>
 
         {/* Interactive WhatsApp Request Form */}
-        <div className="lg:col-span-7">
+        <div className="min-w-0 lg:col-span-7">
           <form
             onSubmit={handleSubmit}
-            className="border border-white/10 bg-[#181818] p-7 sm:p-10"
+            className="border border-white/10 bg-[#181818] p-6 sm:p-10"
           >
-            <p className="eyebrow text-[#C8A45D]">
+            <p className="eyebrow text-[#BF994A]">
               Instant WhatsApp Concierge
             </p>
             <h3 className="font-editorial mt-2 text-2xl text-[#FAF8F5] sm:text-3xl">
@@ -160,7 +160,7 @@ export function BookingSection() {
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder="e.g. Divya Sharma"
-                  className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] placeholder:text-white/30 focus:border-[#C8A45D] focus:outline-none"
+                  className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] placeholder:text-white/30 focus:border-[#BF994A] focus:outline-none"
                 />
               </div>
 
@@ -178,7 +178,7 @@ export function BookingSection() {
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder="+91 98XXX XXXXX"
-                  className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] placeholder:text-white/30 focus:border-[#C8A45D] focus:outline-none"
+                  className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] placeholder:text-white/30 focus:border-[#BF994A] focus:outline-none"
                 />
               </div>
 
@@ -193,7 +193,7 @@ export function BookingSection() {
                   id="booking-service"
                   value={service}
                   onChange={(e) => setService(e.target.value)}
-                  className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] focus:border-[#C8A45D] focus:outline-none"
+                  className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] focus:border-[#BF994A] focus:outline-none"
                 >
                   {SERVICE_CATEGORIES.map((cat) => (
                     <option key={cat.id} value={cat.label}>
@@ -215,7 +215,7 @@ export function BookingSection() {
                   type="date"
                   value={date}
                   onChange={(e) => setDate(e.target.value)}
-                  className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] focus:border-[#C8A45D] focus:outline-none"
+                  className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] focus:border-[#BF994A] focus:outline-none"
                 />
               </div>
 
@@ -230,7 +230,7 @@ export function BookingSection() {
                   id="booking-time"
                   value={timeSlot}
                   onChange={(e) => setTimeSlot(e.target.value)}
-                  className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] focus:border-[#C8A45D] focus:outline-none"
+                  className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] focus:border-[#BF994A] focus:outline-none"
                 >
                   {TIME_SLOTS.map((slot) => (
                     <option key={slot} value={slot}>
@@ -254,23 +254,23 @@ export function BookingSection() {
                 value={notes}
                 onChange={(e) => setNotes(e.target.value)}
                 placeholder="Share preferred timing or hair/bridal details..."
-                className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] placeholder:text-white/30 focus:border-[#C8A45D] focus:outline-none"
+                className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] placeholder:text-white/30 focus:border-[#BF994A] focus:outline-none"
               />
             </div>
 
             <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
               <button
                 type="submit"
-                className="inline-flex w-full items-center justify-center gap-2.5 bg-[#C8A45D] px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.2em] text-[#111111] transition-colors hover:bg-[#E5CF9B] cursor-pointer sm:w-auto"
+                className="inline-flex w-full items-center justify-center gap-2.5 bg-[#BF994A] px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.2em] text-[#111111] transition-colors hover:bg-[#FAEA9A] cursor-pointer sm:w-auto"
               >
                 <MessageCircleIcon className="h-4 w-4" />
                 <span>Send via WhatsApp</span>
               </button>
               <a
                 href={SALON_INFO.phoneHref}
-                className="inline-flex w-full items-center justify-center gap-2 border border-white/20 px-6 py-3.5 text-xs uppercase tracking-[0.18em] text-[#FAF8F5] transition-colors hover:border-[#C8A45D] hover:text-[#E5CF9B] sm:w-auto"
+                className="inline-flex w-full items-center justify-center gap-2 border border-white/20 px-6 py-3.5 text-xs uppercase tracking-[0.18em] text-[#FAF8F5] transition-colors hover:border-[#BF994A] hover:text-[#FAEA9A] sm:w-auto"
               >
-                <PhoneIcon className="h-3.5 w-3.5 text-[#C8A45D]" />
+                <PhoneIcon className="h-3.5 w-3.5 text-[#BF994A]" />
                 <span>Call Directly</span>
               </a>
             </div>

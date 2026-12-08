@@ -18,13 +18,13 @@ export default function ServicesPage() {
         <section className="bg-[#FAF8F5] pb-10 pt-24 sm:pb-16 sm:pt-36">
           <div className="mx-auto max-w-6xl px-5 sm:px-8">
             <div className="flex items-center gap-3">
-              <span className="h-px w-7 bg-[#C8A45D]" />
-              <p className="eyebrow text-[#8C6D32]">
+              <span className="h-px w-7 bg-[#BF994A]" />
+              <p className="eyebrow text-[#80622F]">
                 D&apos;s Aqua Beauty Salon For Women
               </p>
             </div>
             <h1 className="font-editorial mt-3 text-4xl font-normal leading-tight text-[#141414] sm:mt-4 sm:text-6xl">
-              The Service <span className="italic text-[#8C6D32]">Menu</span>
+              The Service <span className="italic text-[#80622F]">Menu</span>
             </h1>
             <p className="mt-4 max-w-xl text-sm leading-relaxed text-[#5C574F] sm:text-base">
               Curated hair, skin, bridal, and beauty treatments—crafted

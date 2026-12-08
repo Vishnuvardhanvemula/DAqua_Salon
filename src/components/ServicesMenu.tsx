@@ -62,7 +62,7 @@ export function ServicesMenu() {
           >
             {/* Clean Static Portrait */}
             <div className="lg:col-span-4">
-              <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F1EDE6] lg:aspect-[3/4]">
+              <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#F1EDE6] sm:aspect-[4/3] lg:aspect-[3/4]">
                 <Image
                   src={category.image}
                   alt={category.label}
@@ -76,8 +76,8 @@ export function ServicesMenu() {
             {/* Clean Hairline Service List */}
             <Reveal delayMs={100} className="lg:col-span-8">
               <div className="flex items-center gap-3">
-                <span className="h-px w-6 bg-[#C8A45D]" />
-                <p className="eyebrow text-[#8C6D32]">
+                <span className="h-px w-6 bg-[#BF994A]" />
+                <p className="eyebrow text-[#80622F]">
                   {category.services.length} Services
                 </p>
               </div>
@@ -114,7 +114,7 @@ export function ServicesMenu() {
               <div className="mt-8">
                 <Link
                   href="/contact"
-                  className="link-underline text-[11px] font-semibold uppercase tracking-[0.24em] text-[#8C6D32] transition-colors hover:text-[#141414]"
+                  className="link-underline text-[11px] font-semibold uppercase tracking-[0.24em] text-[#80622F] transition-colors hover:text-[#141414]"
                 >
                   <span>Book {category.label}</span>
                   <ArrowUpRightIcon className="h-3.5 w-3.5" />

@@ -19,12 +19,12 @@ export default function ContactPage() {
         <section className="bg-[#FAF8F5] pb-10 pt-24 sm:pb-16 sm:pt-36">
           <div className="mx-auto max-w-6xl px-5 sm:px-8">
             <div className="flex items-center gap-3">
-              <span className="h-px w-7 bg-[#C8A45D]" />
-              <p className="eyebrow text-[#8C6D32]">Concierge &amp; Location</p>
+              <span className="h-px w-7 bg-[#BF994A]" />
+              <p className="eyebrow text-[#80622F]">Concierge &amp; Location</p>
             </div>
             <h1 className="font-editorial mt-4 text-4xl font-normal text-[#141414] sm:text-6xl">
               Visit &amp;{" "}
-              <span className="italic text-[#8C6D32]">
+              <span className="italic text-[#80622F]">
                 Book Your Appointment
               </span>
             </h1>

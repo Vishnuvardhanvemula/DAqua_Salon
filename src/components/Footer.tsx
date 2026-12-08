@@ -9,7 +9,7 @@ export function Footer() {
       <footer className="border-t border-white/10 bg-[#0B0B0B] pb-24 pt-12 text-[#FAF8F5]/70 lg:pb-12">
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 px-5 sm:flex-row sm:items-center sm:px-8">
           <Link href="/" className="flex items-center gap-4 group">
-            <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full border border-[#C8A45D]/40 bg-black p-0.5 transition-transform group-hover:scale-105">
+            <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full border border-[#BF994A]/40 bg-black p-0.5 transition-transform group-hover:scale-105">
               <Image
                 src="/logo_BGremoved.png"
                 alt={SALON_INFO.name}
@@ -29,13 +29,13 @@ export function Footer() {
           </Link>
 
           <div className="flex flex-wrap gap-6 text-xs uppercase tracking-[0.18em] text-[#FAF8F5]/75">
-            <Link href="/" className="hover:text-[#E5CF9B]">
+            <Link href="/" className="hover:text-[#FAEA9A]">
               Home
             </Link>
-            <Link href="/services" className="hover:text-[#E5CF9B]">
+            <Link href="/services" className="hover:text-[#FAEA9A]">
               Services &amp; Bridal
             </Link>
-            <Link href="/contact" className="hover:text-[#E5CF9B]">
+            <Link href="/contact" className="hover:text-[#FAEA9A]">
               Book &amp; Visit
             </Link>
           </div>
@@ -55,14 +55,14 @@ export function Footer() {
           href={SALON_INFO.phoneHref}
           className="flex items-center justify-center gap-2 border-r border-white/10 py-3.5 text-xs font-medium uppercase tracking-[0.16em] text-[#FAF8F5]"
         >
-          <PhoneIcon className="h-4 w-4 text-[#C8A45D]" />
+          <PhoneIcon className="h-4 w-4 text-[#BF994A]" />
           <span>Call Salon</span>
         </a>
         <a
           href={`https://wa.me/${SALON_INFO.whatsappNumber}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center justify-center gap-2 bg-[#C8A45D] py-3.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#111111]"
+          className="flex items-center justify-center gap-2 bg-[#BF994A] py-3.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#111111]"
         >
           <MessageCircleIcon className="h-4 w-4" />
           <span>WhatsApp Book</span>
