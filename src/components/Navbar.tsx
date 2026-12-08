@@ -31,11 +31,11 @@ export function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         solidHeader
-          ? "bg-[#0D0D0D]/98 backdrop-blur-md border-b border-white/10 py-3"
+          ? "bg-[#0D0D0D]/95 backdrop-blur-md border-b border-white/10 py-3"
           : "bg-gradient-to-b from-black/75 via-black/35 to-transparent py-5"
       }`}
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-8">
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-5 sm:px-8">
         <Link href="/" className="flex items-center gap-3 group">
           <div className="relative h-11 w-11 shrink-0 overflow-hidden rounded-full border border-[#C8A45D]/40 bg-black/70 p-0.5 transition-transform duration-300 group-hover:scale-105">
             <Image
@@ -47,11 +47,11 @@ export function Navbar() {
               priority
             />
           </div>
-          <div className="hidden sm:block">
-            <p className="font-editorial text-lg tracking-wide text-[#FAF8F5] leading-none">
+          <div className="block">
+            <p className="font-editorial text-base sm:text-lg tracking-wide text-[#FAF8F5] leading-none">
               D&apos;s Aqua
             </p>
-            <p className="mt-1 text-[10px] uppercase tracking-[0.22em] text-[#E5CF9B]">
+            <p className="mt-0.5 text-[9px] sm:text-[10px] uppercase tracking-[0.2em] sm:tracking-[0.22em] text-[#E7D3A4]">
               Beauty Salon For Women
             </p>
           </div>

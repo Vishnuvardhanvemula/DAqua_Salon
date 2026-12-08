@@ -9,10 +9,10 @@ export function FaqAndReviews() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="bg-[#FAF8F5] py-24 sm:py-28">
-      <div className="mx-auto max-w-6xl px-6 sm:px-10">
+    <section className="bg-[#FAF8F5] py-16 sm:py-24 lg:py-28">
+      <div className="mx-auto max-w-6xl px-5 sm:px-8">
         {/* Editorial Pull-Quote Testimonials */}
-        <Reveal className="border-b border-[#141414]/10 pb-20">
+        <Reveal className="border-b border-[#141414]/10 pb-14 sm:pb-20">
           <div className="flex items-center gap-3">
             <span className="h-px w-7 bg-[#C8A45D]" />
             <p className="eyebrow text-[#8C6D32]">Guest Reflections</p>
@@ -22,16 +22,16 @@ export function FaqAndReviews() {
             <span className="italic text-[#8C6D32]">Hennur &amp; Bengaluru</span>
           </h2>
 
-          <div className="mt-14 grid grid-cols-1 gap-12 md:grid-cols-3 md:gap-0 md:divide-x md:divide-[#141414]/10">
+          <div className="mt-10 grid grid-cols-1 gap-10 sm:mt-14 lg:grid-cols-3 lg:gap-0 lg:divide-x lg:divide-[#141414]/10">
             {TESTIMONIALS.map((item, idx) => (
               <blockquote
                 key={item.author}
                 className={`flex flex-col justify-between ${
                   idx === 0
-                    ? "md:pr-10"
+                    ? "lg:pr-10"
                     : idx === 1
-                    ? "md:px-10"
-                    : "md:pl-10"
+                    ? "lg:px-10"
+                    : "lg:pl-10"
                 }`}
               >
                 <div>
@@ -57,7 +57,7 @@ export function FaqAndReviews() {
         </Reveal>
 
         {/* FAQs */}
-        <Reveal delayMs={100} className="mt-20 grid grid-cols-1 gap-10 lg:grid-cols-12">
+        <Reveal delayMs={100} className="mt-14 grid grid-cols-1 gap-8 sm:mt-20 sm:gap-10 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <div className="flex items-center gap-3">
               <span className="h-px w-7 bg-[#C8A45D]" />

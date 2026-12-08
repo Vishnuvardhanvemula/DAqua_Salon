@@ -6,8 +6,8 @@ import { MessageCircleIcon, PhoneIcon } from "./Icons";
 export function Footer() {
   return (
     <>
-      <footer className="border-t border-white/10 bg-[#0B0B0B] pb-24 pt-12 text-[#FAF8F5]/70 sm:pb-12">
-        <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 px-5 sm:flex-row sm:items-center sm:px-8">
+      <footer className="border-t border-white/10 bg-[#0B0B0B] pb-24 pt-12 text-[#FAF8F5]/70 lg:pb-12">
+        <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 px-5 sm:flex-row sm:items-center sm:px-8">
           <Link href="/" className="flex items-center gap-4 group">
             <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full border border-[#C8A45D]/40 bg-black p-0.5 transition-transform group-hover:scale-105">
               <Image

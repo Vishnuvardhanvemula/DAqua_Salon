@@ -8,9 +8,9 @@ export function SignatureRituals() {
   return (
     <section
       id="rituals"
-      className="bg-[#0D0D0D] py-24 text-[#FAF8F5] sm:py-32"
+      className="bg-[#0D0D0D] py-16 text-[#FAF8F5] sm:py-24 lg:py-32"
     >
-      <div className="mx-auto max-w-6xl px-6 sm:px-10">
+      <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal className="max-w-xl">
           <div className="flex items-center gap-3">
             <span className="h-px w-7 bg-[#C8A45D]" />
@@ -26,13 +26,13 @@ export function SignatureRituals() {
           </p>
         </Reveal>
 
-        <div className="mt-16 space-y-24">
+        <div className="mt-12 space-y-16 sm:mt-16 sm:space-y-24">
           {SIGNATURE_RITUALS.map((ritual, idx) => {
             const reversed = idx % 2 === 1;
             return (
               <article
                 key={ritual.id}
-                className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16"
+                className="grid grid-cols-1 items-center gap-8 sm:gap-12 lg:grid-cols-12 lg:gap-16"
               >
                 <div
                   className={`lg:col-span-6 ${reversed ? "lg:order-2" : ""}`}

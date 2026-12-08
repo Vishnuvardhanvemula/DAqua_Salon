@@ -6,10 +6,10 @@ import { Reveal } from "./Reveal";
 
 export function AboutAtelier() {
   return (
-    <section id="atelier" className="bg-[#FAF8F5] py-24 sm:py-32">
-      <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-14 px-6 sm:px-10 lg:grid-cols-12 lg:gap-20">
+    <section id="atelier" className="bg-[#FAF8F5] py-16 sm:py-24 lg:py-32">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 px-5 sm:gap-14 sm:px-8 lg:grid-cols-12 lg:gap-20">
         <div className="lg:col-span-5">
-          <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#F1EDE6]">
+          <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F1EDE6] lg:aspect-[4/5]">
             <Image
               src="/images/facial-ritual.jpg"
               alt="Serene women's facial treatment at D's Aqua Beauty Salon"

@@ -58,7 +58,7 @@ export const SIGNATURE_RITUALS: SignatureRitual[] = [
       "Repairs colour-treated, dry, or heat-stressed strands",
       "Delivers luminous shine and natural movement",
     ],
-    image: "/images/hair-botox.jpg",
+    image: "/images/hair-layered.jpg",
   },
   {
     id: "nanoplastia",
@@ -72,7 +72,7 @@ export const SIGNATURE_RITUALS: SignatureRitual[] = [
       "Long-lasting sleekness with healthy, natural ends",
       "Cuts daily blow-dry and styling time in half",
     ],
-    image: "/images/hair-couture.jpg",
+    image: "/images/hair-straightening.jpg",
   },
 ];
 
@@ -115,7 +115,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     id: "hair-rituals",
     label: "Hair Botox & Nanoplastia",
     subtitle: "Restorative hair science for strength, hydration, and mirror shine",
-    image: "/images/hair-botox.jpg",
+    image: "/images/hair-styling.jpg",
     services: [
       {
         name: "Hair Botox Therapy",
@@ -149,7 +149,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     id: "skin-rituals",
     label: "Skin & Facial Treatments",
     subtitle: "Calming, glow-restoring therapies tailored for radiant skin",
-    image: "/images/facial-ritual.jpg",
+    image: "/images/spa-care.jpg",
     services: [
       {
         name: "D's Aqua Signature Glow Facial",
@@ -215,7 +215,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     id: "nails-essentials",
     label: "Nails & Beauty Essentials",
     subtitle: "Polished finishing touches and everyday self-care in serene comfort",
-    image: "/images/makeup-studio.jpg",
+    image: "/images/nails-care.jpg",
     services: [
       {
         name: "Luxury Spa Manicure & Pedicure",

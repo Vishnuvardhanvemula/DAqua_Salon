@@ -115,6 +115,16 @@ body {
   }
 }
 
+/* Hide horizontal scrollbar on clean tab bars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
 /* Subtle luxury scrollbar */
 ::-webkit-scrollbar {
   width: 6px;

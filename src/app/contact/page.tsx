@@ -16,12 +16,17 @@ export default function ContactPage() {
     <div className="min-h-screen flex flex-col">
       <Navbar />
       <main className="flex-1">
-        <section className="bg-[#FAF8F5] pb-14 pt-28 sm:pb-20 sm:pt-36">
-          <div className="mx-auto max-w-7xl px-5 sm:px-8">
-            <p className="eyebrow text-[#8C6D32]">Concierge &amp; Location</p>
-            <h1 className="font-editorial mt-3 text-4xl font-normal text-[#141414] sm:text-6xl">
+        <section className="bg-[#FAF8F5] pb-10 pt-24 sm:pb-16 sm:pt-36">
+          <div className="mx-auto max-w-6xl px-5 sm:px-8">
+            <div className="flex items-center gap-3">
+              <span className="h-px w-7 bg-[#C8A45D]" />
+              <p className="eyebrow text-[#8C6D32]">Concierge &amp; Location</p>
+            </div>
+            <h1 className="font-editorial mt-4 text-4xl font-normal text-[#141414] sm:text-6xl">
               Visit &amp;{" "}
-              <span className="italic">Book Your Appointment</span>
+              <span className="italic text-[#8C6D32]">
+                Book Your Appointment
+              </span>
             </h1>
             <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#5C574F] sm:text-base">
               1st Floor, Idhaya Complex, 14, Hennur Bagalur Main Rd,

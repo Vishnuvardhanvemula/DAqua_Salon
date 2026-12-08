@@ -11,11 +11,21 @@ import {
   PhoneIcon,
 } from "./Icons";
 
+const TIME_SLOTS = [
+  "10:00 AM – 12:00 PM",
+  "12:00 PM – 2:00 PM",
+  "2:00 PM – 4:00 PM",
+  "4:00 PM – 6:00 PM",
+  "6:00 PM – 8:00 PM",
+  "Flexible / Any Time",
+];
+
 export function BookingSection() {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [service, setService] = useState("Hair Botox & Nanoplastia");
   const [date, setDate] = useState("");
+  const [timeSlot, setTimeSlot] = useState(TIME_SLOTS[0]);
   const [notes, setNotes] = useState("");
 
   function handleSubmit(e: FormEvent<HTMLFormElement>) {
@@ -27,6 +37,7 @@ export function BookingSection() {
       `• Phone: ${phone.trim() || "Not provided"}`,
       `• Service: ${service}`,
       date ? `• Preferred Date: ${date}` : null,
+      `• Preferred Time: ${timeSlot}`,
       notes.trim() ? `• Notes: ${notes.trim()}` : null,
     ].filter(Boolean);
 
@@ -37,14 +48,17 @@ export function BookingSection() {
   }
 
   return (
-    <section id="book" className="bg-[#111111] py-20 text-[#FAF8F5] sm:py-24">
-      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16">
+    <section id="book" className="bg-[#0D0D0D] py-16 text-[#FAF8F5] sm:py-24">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-5 sm:gap-12 sm:px-8 lg:grid-cols-12 lg:gap-16">
         {/* Visit Us / Location Info */}
         <div className="lg:col-span-5">
-          <p className="eyebrow text-[#C8A45D]">Visit The Studio</p>
-          <h2 className="font-editorial mt-3 text-3xl font-normal sm:text-5xl">
+          <div className="flex items-center gap-3">
+            <span className="h-px w-7 bg-[#C8A45D]" />
+            <p className="eyebrow text-[#C8A45D]">Visit The Studio</p>
+          </div>
+          <h2 className="font-editorial mt-4 text-3xl font-normal sm:text-5xl">
             Book Your{" "}
-            <span className="italic text-[#E5CF9B]">Appointment</span>
+            <span className="italic text-[#E7D3A4]">Appointment</span>
           </h2>
           <p className="mt-4 text-sm leading-relaxed text-[#FAF8F5]/75">
             Reserve your session via WhatsApp or call us directly. We are open
@@ -124,7 +138,7 @@ export function BookingSection() {
             onSubmit={handleSubmit}
             className="border border-white/10 bg-[#181818] p-7 sm:p-10"
           >
-            <p className="text-[11px] uppercase tracking-[0.22em] text-[#C8A45D]">
+            <p className="eyebrow text-[#C8A45D]">
               Instant WhatsApp Concierge
             </p>
             <h3 className="font-editorial mt-2 text-2xl text-[#FAF8F5] sm:text-3xl">
@@ -168,7 +182,7 @@ export function BookingSection() {
                 />
               </div>
 
-              <div>
+              <div className="sm:col-span-2">
                 <label
                   htmlFor="booking-service"
                   className="block text-[11px] uppercase tracking-[0.18em] text-[#FAF8F5]/70"
@@ -204,6 +218,27 @@ export function BookingSection() {
                   className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] focus:border-[#C8A45D] focus:outline-none"
                 />
               </div>
+
+              <div>
+                <label
+                  htmlFor="booking-time"
+                  className="block text-[11px] uppercase tracking-[0.18em] text-[#FAF8F5]/70"
+                >
+                  Preferred Time Slot
+                </label>
+                <select
+                  id="booking-time"
+                  value={timeSlot}
+                  onChange={(e) => setTimeSlot(e.target.value)}
+                  className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] focus:border-[#C8A45D] focus:outline-none"
+                >
+                  {TIME_SLOTS.map((slot) => (
+                    <option key={slot} value={slot}>
+                      {slot}
+                    </option>
+                  ))}
+                </select>
+              </div>
             </div>
 
             <div className="mt-5">
@@ -223,17 +258,17 @@ export function BookingSection() {
               />
             </div>
 
-            <div className="mt-7 flex flex-wrap items-center gap-4">
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
               <button
                 type="submit"
-                className="inline-flex items-center gap-2.5 bg-[#C8A45D] px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.2em] text-[#111111] transition-colors hover:bg-[#E5CF9B] cursor-pointer"
+                className="inline-flex w-full items-center justify-center gap-2.5 bg-[#C8A45D] px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.2em] text-[#111111] transition-colors hover:bg-[#E5CF9B] cursor-pointer sm:w-auto"
               >
                 <MessageCircleIcon className="h-4 w-4" />
                 <span>Send via WhatsApp</span>
               </button>
               <a
                 href={SALON_INFO.phoneHref}
-                className="inline-flex items-center gap-2 border border-white/20 px-6 py-3.5 text-xs uppercase tracking-[0.18em] text-[#FAF8F5] transition-colors hover:border-[#C8A45D] hover:text-[#E5CF9B]"
+                className="inline-flex w-full items-center justify-center gap-2 border border-white/20 px-6 py-3.5 text-xs uppercase tracking-[0.18em] text-[#FAF8F5] transition-colors hover:border-[#C8A45D] hover:text-[#E5CF9B] sm:w-auto"
               >
                 <PhoneIcon className="h-3.5 w-3.5 text-[#C8A45D]" />
                 <span>Call Directly</span>

@@ -18,9 +18,12 @@ export default function Home() {
 
         {/* Quiet Gateway to Services & Booking */}
         <section className="border-b border-[#141414]/10 bg-[#F1EDE6] py-20 sm:py-24">
-          <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 px-6 sm:px-10 lg:flex-row lg:items-center">
+          <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 px-5 sm:px-8 lg:flex-row lg:items-center">
             <div className="max-w-xl">
-              <p className="eyebrow text-[#8C6D32]">The Full Menu</p>
+              <div className="flex items-center gap-3">
+                <span className="h-px w-7 bg-[#C8A45D]" />
+                <p className="eyebrow text-[#8C6D32]">The Full Menu</p>
+              </div>
               <h2 className="font-editorial mt-3 text-3xl font-normal text-[#141414] sm:text-5xl">
                 Hair, Skin, Bridal &amp;{" "}
                 <span className="italic text-[#8C6D32]">Nails</span>
