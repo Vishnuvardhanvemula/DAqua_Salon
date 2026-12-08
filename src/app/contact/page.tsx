@@ -1,0 +1,40 @@
+import type { Metadata } from "next";
+import { BookingSection } from "@/components/BookingSection";
+import { FaqAndReviews } from "@/components/FaqAndReviews";
+import { Footer } from "@/components/Footer";
+import { Navbar } from "@/components/Navbar";
+
+export const metadata: Metadata = {
+  title:
+    "Book Appointment & Visit Us | D's Aqua Beauty Salon For Women, Hennur",
+  description:
+    "Visit D's Aqua Beauty Salon For Women at 1st Floor, Idhaya Complex, 14, Hennur Bagalur Main Rd, Bengaluru. Open Mon–Sun, 10:00 AM–8:00 PM. Call or WhatsApp +91 99000 85584.",
+};
+
+export default function ContactPage() {
+  return (
+    <div className="min-h-screen flex flex-col">
+      <Navbar />
+      <main className="flex-1">
+        <section className="bg-[#FAF8F5] pb-14 pt-28 sm:pb-20 sm:pt-36">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8">
+            <p className="eyebrow text-[#8C6D32]">Concierge &amp; Location</p>
+            <h1 className="font-editorial mt-3 text-4xl font-normal text-[#141414] sm:text-6xl">
+              Visit &amp;{" "}
+              <span className="italic">Book Your Appointment</span>
+            </h1>
+            <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#5C574F] sm:text-base">
+              1st Floor, Idhaya Complex, 14, Hennur Bagalur Main Rd,
+              Geddalahalli, Rammana Layout, Kothanur, Bengaluru 560077 • Open
+              Mon–Sun, 10:00 AM–8:00 PM.
+            </p>
+          </div>
+        </section>
+
+        <BookingSection />
+        <FaqAndReviews />
+      </main>
+      <Footer />
+    </div>
+  );
+}

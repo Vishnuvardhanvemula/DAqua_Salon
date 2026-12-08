@@ -1,0 +1,247 @@
+"use client";
+
+import { FormEvent, useState } from "react";
+import { SALON_INFO, SERVICE_CATEGORIES } from "@/data/salon";
+import {
+  ArrowUpRightIcon,
+  ClockIcon,
+  InstagramIcon,
+  MapPinIcon,
+  MessageCircleIcon,
+  PhoneIcon,
+} from "./Icons";
+
+export function BookingSection() {
+  const [name, setName] = useState("");
+  const [phone, setPhone] = useState("");
+  const [service, setService] = useState("Hair Botox & Nanoplastia");
+  const [date, setDate] = useState("");
+  const [notes, setNotes] = useState("");
+
+  function handleSubmit(e: FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const lines = [
+      `Hello D's Aqua Beauty Salon For Women,`,
+      `I would like to book an appointment:`,
+      `• Name: ${name.trim() || "Guest"}`,
+      `• Phone: ${phone.trim() || "Not provided"}`,
+      `• Service: ${service}`,
+      date ? `• Preferred Date: ${date}` : null,
+      notes.trim() ? `• Notes: ${notes.trim()}` : null,
+    ].filter(Boolean);
+
+    const url = `https://wa.me/${SALON_INFO.whatsappNumber}?text=${encodeURIComponent(
+      lines.join("\n")
+    )}`;
+    window.open(url, "_blank", "noopener,noreferrer");
+  }
+
+  return (
+    <section id="book" className="bg-[#111111] py-20 text-[#FAF8F5] sm:py-24">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16">
+        {/* Visit Us / Location Info */}
+        <div className="lg:col-span-5">
+          <p className="eyebrow text-[#C8A45D]">Visit The Studio</p>
+          <h2 className="font-editorial mt-3 text-3xl font-normal sm:text-5xl">
+            Book Your{" "}
+            <span className="italic text-[#E5CF9B]">Appointment</span>
+          </h2>
+          <p className="mt-4 text-sm leading-relaxed text-[#FAF8F5]/75">
+            Reserve your session via WhatsApp or call us directly. We are open
+            every day of the week to welcome you.
+          </p>
+
+          <div className="mt-9 space-y-6 border-t border-white/10 pt-8 text-sm">
+            <div className="flex items-start gap-3.5">
+              <MapPinIcon className="mt-1 h-4 w-4 shrink-0 text-[#C8A45D]" />
+              <div>
+                <p className="text-[11px] uppercase tracking-[0.2em] text-[#C8A45D]">
+                  Address
+                </p>
+                <p className="mt-1 leading-relaxed text-[#FAF8F5]/85">
+                  {SALON_INFO.address}
+                </p>
+                <a
+                  href={SALON_INFO.mapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-2 inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.18em] text-[#E5CF9B] hover:underline"
+                >
+                  <span>Open in Google Maps</span>
+                  <ArrowUpRightIcon className="h-3.5 w-3.5" />
+                </a>
+              </div>
+            </div>
+
+            <div className="flex items-start gap-3.5">
+              <ClockIcon className="mt-1 h-4 w-4 shrink-0 text-[#C8A45D]" />
+              <div>
+                <p className="text-[11px] uppercase tracking-[0.2em] text-[#C8A45D]">
+                  Opening Hours
+                </p>
+                <p className="mt-1 text-[#FAF8F5]/85">{SALON_INFO.hours}</p>
+              </div>
+            </div>
+
+            <div className="flex items-start gap-3.5">
+              <PhoneIcon className="mt-1 h-4 w-4 shrink-0 text-[#C8A45D]" />
+              <div>
+                <p className="text-[11px] uppercase tracking-[0.2em] text-[#C8A45D]">
+                  Phone &amp; WhatsApp
+                </p>
+                <a
+                  href={SALON_INFO.phoneHref}
+                  className="mt-1 block text-base font-medium text-[#FAF8F5] hover:text-[#E5CF9B]"
+                >
+                  {SALON_INFO.phoneDisplay}
+                </a>
+              </div>
+            </div>
+
+            <div className="flex items-start gap-3.5">
+              <InstagramIcon className="mt-1 h-4 w-4 shrink-0 text-[#C8A45D]" />
+              <div>
+                <p className="text-[11px] uppercase tracking-[0.2em] text-[#C8A45D]">
+                  Instagram
+                </p>
+                <a
+                  href={SALON_INFO.instagramUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-1 inline-flex items-center gap-1.5 text-[#FAF8F5]/85 hover:text-[#E5CF9B]"
+                >
+                  <span>{SALON_INFO.instagramHandle}</span>
+                  <ArrowUpRightIcon className="h-3.5 w-3.5" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Interactive WhatsApp Request Form */}
+        <div className="lg:col-span-7">
+          <form
+            onSubmit={handleSubmit}
+            className="border border-white/10 bg-[#181818] p-7 sm:p-10"
+          >
+            <p className="text-[11px] uppercase tracking-[0.22em] text-[#C8A45D]">
+              Instant WhatsApp Concierge
+            </p>
+            <h3 className="font-editorial mt-2 text-2xl text-[#FAF8F5] sm:text-3xl">
+              Request a Time Slot
+            </h3>
+
+            <div className="mt-7 grid grid-cols-1 gap-5 sm:grid-cols-2">
+              <div>
+                <label
+                  htmlFor="booking-name"
+                  className="block text-[11px] uppercase tracking-[0.18em] text-[#FAF8F5]/70"
+                >
+                  Your Name *
+                </label>
+                <input
+                  id="booking-name"
+                  type="text"
+                  required
+                  value={name}
+                  onChange={(e) => setName(e.target.value)}
+                  placeholder="e.g. Divya Sharma"
+                  className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] placeholder:text-white/30 focus:border-[#C8A45D] focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label
+                  htmlFor="booking-phone"
+                  className="block text-[11px] uppercase tracking-[0.18em] text-[#FAF8F5]/70"
+                >
+                  Phone Number *
+                </label>
+                <input
+                  id="booking-phone"
+                  type="tel"
+                  required
+                  value={phone}
+                  onChange={(e) => setPhone(e.target.value)}
+                  placeholder="+91 98XXX XXXXX"
+                  className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] placeholder:text-white/30 focus:border-[#C8A45D] focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label
+                  htmlFor="booking-service"
+                  className="block text-[11px] uppercase tracking-[0.18em] text-[#FAF8F5]/70"
+                >
+                  Service Category
+                </label>
+                <select
+                  id="booking-service"
+                  value={service}
+                  onChange={(e) => setService(e.target.value)}
+                  className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] focus:border-[#C8A45D] focus:outline-none"
+                >
+                  {SERVICE_CATEGORIES.map((cat) => (
+                    <option key={cat.id} value={cat.label}>
+                      {cat.label}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label
+                  htmlFor="booking-date"
+                  className="block text-[11px] uppercase tracking-[0.18em] text-[#FAF8F5]/70"
+                >
+                  Preferred Date
+                </label>
+                <input
+                  id="booking-date"
+                  type="date"
+                  value={date}
+                  onChange={(e) => setDate(e.target.value)}
+                  className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] focus:border-[#C8A45D] focus:outline-none"
+                />
+              </div>
+            </div>
+
+            <div className="mt-5">
+              <label
+                htmlFor="booking-notes"
+                className="block text-[11px] uppercase tracking-[0.18em] text-[#FAF8F5]/70"
+              >
+                Notes (Optional)
+              </label>
+              <textarea
+                id="booking-notes"
+                rows={3}
+                value={notes}
+                onChange={(e) => setNotes(e.target.value)}
+                placeholder="Share preferred timing or hair/bridal details..."
+                className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] placeholder:text-white/30 focus:border-[#C8A45D] focus:outline-none"
+              />
+            </div>
+
+            <div className="mt-7 flex flex-wrap items-center gap-4">
+              <button
+                type="submit"
+                className="inline-flex items-center gap-2.5 bg-[#C8A45D] px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.2em] text-[#111111] transition-colors hover:bg-[#E5CF9B] cursor-pointer"
+              >
+                <MessageCircleIcon className="h-4 w-4" />
+                <span>Send via WhatsApp</span>
+              </button>
+              <a
+                href={SALON_INFO.phoneHref}
+                className="inline-flex items-center gap-2 border border-white/20 px-6 py-3.5 text-xs uppercase tracking-[0.18em] text-[#FAF8F5] transition-colors hover:border-[#C8A45D] hover:text-[#E5CF9B]"
+              >
+                <PhoneIcon className="h-3.5 w-3.5 text-[#C8A45D]" />
+                <span>Call Directly</span>
+              </a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  );
+}

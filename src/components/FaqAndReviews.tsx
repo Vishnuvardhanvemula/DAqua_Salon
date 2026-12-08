@@ -1,0 +1,117 @@
+"use client";
+
+import { useState } from "react";
+import { FAQS, TESTIMONIALS } from "@/data/salon";
+import { ChevronDownIcon } from "./Icons";
+import { Reveal } from "./Reveal";
+
+export function FaqAndReviews() {
+  const [openIndex, setOpenIndex] = useState<number | null>(0);
+
+  return (
+    <section className="bg-[#FAF8F5] py-24 sm:py-28">
+      <div className="mx-auto max-w-6xl px-6 sm:px-10">
+        {/* Editorial Pull-Quote Testimonials */}
+        <Reveal className="border-b border-[#141414]/10 pb-20">
+          <div className="flex items-center gap-3">
+            <span className="h-px w-7 bg-[#C8A45D]" />
+            <p className="eyebrow text-[#8C6D32]">Guest Reflections</p>
+          </div>
+          <h2 className="font-editorial mt-4 text-3xl font-normal text-[#141414] sm:text-5xl">
+            Words From Women Across{" "}
+            <span className="italic text-[#8C6D32]">Hennur &amp; Bengaluru</span>
+          </h2>
+
+          <div className="mt-14 grid grid-cols-1 gap-12 md:grid-cols-3 md:gap-0 md:divide-x md:divide-[#141414]/10">
+            {TESTIMONIALS.map((item, idx) => (
+              <blockquote
+                key={item.author}
+                className={`flex flex-col justify-between ${
+                  idx === 0
+                    ? "md:pr-10"
+                    : idx === 1
+                    ? "md:px-10"
+                    : "md:pl-10"
+                }`}
+              >
+                <div>
+                  <span
+                    className="font-editorial block text-5xl leading-none text-[#C8A45D]/70"
+                    aria-hidden="true"
+                  >
+                    &ldquo;
+                  </span>
+                  <p className="font-editorial mt-2 text-xl italic leading-relaxed text-[#141414] sm:text-[1.35rem]">
+                    {item.quote}
+                  </p>
+                </div>
+                <div className="mt-8 border-t border-[#141414]/10 pt-4">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#141414]">
+                    {item.author}
+                  </p>
+                  <p className="mt-1 text-xs text-[#8C6D32]">{item.service}</p>
+                </div>
+              </blockquote>
+            ))}
+          </div>
+        </Reveal>
+
+        {/* FAQs */}
+        <Reveal delayMs={100} className="mt-20 grid grid-cols-1 gap-10 lg:grid-cols-12">
+          <div className="lg:col-span-4">
+            <div className="flex items-center gap-3">
+              <span className="h-px w-7 bg-[#C8A45D]" />
+              <p className="eyebrow text-[#8C6D32]">Good to Know</p>
+            </div>
+            <h2 className="font-editorial mt-4 text-3xl font-normal text-[#141414] sm:text-4xl">
+              Frequently Asked{" "}
+              <span className="italic text-[#8C6D32]">Questions</span>
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-[#5C574F]">
+              Everything you need to know before your Hair Botox, Nanoplastia,
+              or bridal appointment.
+            </p>
+          </div>
+
+          <div className="divide-y divide-[#141414]/10 border-t border-b border-[#141414]/10 lg:col-span-8">
+            {FAQS.map((faq, idx) => {
+              const isOpen = openIndex === idx;
+              return (
+                <div key={faq.question} className="py-6">
+                  <button
+                    type="button"
+                    onClick={() => setOpenIndex(isOpen ? null : idx)}
+                    className="flex w-full items-center justify-between gap-4 text-left cursor-pointer"
+                    aria-expanded={isOpen}
+                  >
+                    <span className="font-editorial text-xl text-[#141414] sm:text-2xl">
+                      {faq.question}
+                    </span>
+                    <ChevronDownIcon
+                      className={`h-5 w-5 shrink-0 text-[#8C6D32] transition-transform duration-300 ${
+                        isOpen ? "rotate-180" : ""
+                      }`}
+                    />
+                  </button>
+                  <div
+                    className={`grid transition-all duration-300 ease-out ${
+                      isOpen
+                        ? "grid-rows-[1fr] opacity-100 mt-3.5"
+                        : "grid-rows-[0fr] opacity-0"
+                    }`}
+                  >
+                    <div className="overflow-hidden">
+                      <p className="max-w-2xl text-sm leading-[1.8] text-[#5C574F]">
+                        {faq.answer}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </Reveal>
+      </div>
+    </section>
+  );
+}

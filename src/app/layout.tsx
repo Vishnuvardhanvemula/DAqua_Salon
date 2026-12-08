@@ -1,0 +1,87 @@
+import type { Metadata } from "next";
+import { Bodoni_Moda, Manrope } from "next/font/google";
+import "./globals.css";
+
+const bodoniModa = Bodoni_Moda({
+  variable: "--font-display",
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
+});
+
+const manrope = Manrope({
+  variable: "--font-body",
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+});
+
+export const metadata: Metadata = {
+  title:
+    "D's Aqua Beauty Salon For Women | Hair Couture, Botox, Nanoplastia & Bridal Studio in Hennur, Bengaluru",
+  description:
+    "D's Aqua Beauty Salon For Women at Idhaya Complex, Hennur Bagalur Main Rd, Bengaluru. Bespoke Hair Botox, Nanoplastia, precision cuts, skin treatments, and bridal makeovers. Open Mon–Sun, 10:00 AM–8:00 PM.",
+  keywords: [
+    "D's Aqua Beauty Salon For Women",
+    "D's Aqua Salon Hennur",
+    "Hair Botox Hennur Bangalore",
+    "Nanoplastia Kothanur Bengaluru",
+    "Women Beauty Salon Geddalahalli",
+    "Bridal Makeup Hennur Main Road",
+  ],
+  icons: {
+    icon: "/logo.jpg",
+    shortcut: "/logo.jpg",
+    apple: "/logo.jpg",
+  },
+  openGraph: {
+    title: "D's Aqua Beauty Salon For Women | Hennur, Bengaluru",
+    description:
+      "Bespoke Hair Couture, Hair Botox, Nanoplastia, Skin Treatments & Bridal Makeovers at Idhaya Complex, Hennur Bagalur Main Rd, Bengaluru.",
+    type: "website",
+    locale: "en_IN",
+    images: [
+      {
+        url: "/logo.jpg",
+        width: 800,
+        height: 800,
+        alt: "D's Aqua Beauty Salon For Women",
+      },
+    ],
+  },
+};
+
+const salonJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  name: "D's Aqua Beauty Salon For Women",
+  image: "/logo.jpg",
+  telephone: "+91 99000 85584",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress:
+      "1st Floor, Idhaya Complex, 14, Hennur Bagalur Main Rd, Geddalahalli, Rammana Layout, Kothanur",
+    addressLocality: "Bengaluru",
+    addressRegion: "KA",
+    postalCode: "560077",
+    addressCountry: "IN",
+  },
+  openingHours: "Mo-Su 10:00-20:00",
+  sameAs: ["https://www.instagram.com/d_aqua.salon/"],
+};
+
+export default function RootLayout({ children }: LayoutProps<"/">) {
+  return (
+    <html
+      lang="en"
+      className={`${bodoniModa.variable} ${manrope.variable} scroll-smooth antialiased`}
+    >
+      <body className="min-h-screen bg-[#FAF8F5] text-[#141414] font-sans selection:bg-[#C8A45D]/25 selection:text-[#141414]">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(salonJsonLd) }}
+        />
+        {children}
+      </body>
+    </html>
+  );
+}
