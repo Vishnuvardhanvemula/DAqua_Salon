@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { BookingSection } from "@/components/BookingSection";
 import { FaqAndReviews } from "@/components/FaqAndReviews";
 import { Footer } from "@/components/Footer";
@@ -36,7 +37,9 @@ export default function ContactPage() {
           </div>
         </section>
 
-        <BookingSection />
+        <Suspense fallback={<div className="bg-[#0D0D0D] py-24" />}>
+          <BookingSection />
+        </Suspense>
         <FaqAndReviews />
       </main>
       <Footer />

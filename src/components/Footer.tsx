@@ -35,6 +35,9 @@ export function Footer() {
             <Link href="/services" className="hover:text-[#FAEA9A]">
               Services &amp; Bridal
             </Link>
+            <Link href="/blog" className="hover:text-[#FAEA9A]">
+              Journal
+            </Link>
             <Link href="/contact" className="hover:text-[#FAEA9A]">
               Book &amp; Visit
             </Link>

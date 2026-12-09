@@ -10,6 +10,7 @@ import { CloseIcon, MenuIcon, PhoneIcon } from "./Icons";
 const NAV_LINKS = [
   { label: "Home", href: "/" },
   { label: "Services", href: "/services" },
+  { label: "Journal", href: "/blog" },
   { label: "Visit Us", href: "/contact" },
 ];
 
@@ -62,7 +63,7 @@ export function Navbar() {
             const isActive =
               item.href === "/"
                 ? pathname === "/"
-                : pathname === item.href.split("#")[0];
+                : pathname.startsWith(item.href);
             return (
               <Link
                 key={item.href}

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
 import { ServicesMenu } from "@/components/ServicesMenu";
@@ -33,7 +34,9 @@ export default function ServicesPage() {
           </div>
         </section>
 
-        <ServicesMenu />
+        <Suspense fallback={<div className="bg-[#FAF8F5] py-24" />}>
+          <ServicesMenu />
+        </Suspense>
       </main>
       <Footer />
     </div>

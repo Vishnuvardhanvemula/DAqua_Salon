@@ -1,12 +1,27 @@
+export type ServiceTrack = "salon" | "makeup";
+
+export interface TrackPillar {
+  id: ServiceTrack;
+  index: string;
+  eyebrow: string;
+  title: string;
+  subtitle: string;
+  highlights: string[];
+  image: string;
+  href: string;
+}
+
 export interface ServiceItem {
   name: string;
   description: string;
   duration?: string;
+  price?: string;
   tag?: string;
 }
 
 export interface ServiceCategory {
   id: string;
+  track: ServiceTrack;
   label: string;
   subtitle: string;
   image: string;
@@ -45,6 +60,29 @@ export const SALON_INFO = {
     "https://www.google.com/maps/search/?api=1&query=Idhaya+Complex+14+Hennur+Bagalur+Main+Rd+Geddalahalli+Kothanur+Bengaluru+560077",
 } as const;
 
+export const TRACK_PILLARS: TrackPillar[] = [
+  {
+    id: "salon",
+    index: "01",
+    eyebrow: "Hair · Skin · Nails",
+    title: "Salon Services",
+    subtitle: "Nanoplastia, Keratin repair, precision cuts, facials & nail care.",
+    highlights: ["Hair Couture & Colour", "Nanoplastia & Keratin", "Skin & Nails"],
+    image: "/images/hair-botox.jpg",
+    href: "/services?track=salon",
+  },
+  {
+    id: "makeup",
+    index: "02",
+    eyebrow: "Bridal · Occasion",
+    title: "Makeup Services",
+    subtitle: "HD & airbrush bridal artistry, engagement glam & saree draping.",
+    highlights: ["Signature Bridal", "Engagement Glam", "Saree Draping"],
+    image: "/images/bridal-couture.jpg",
+    href: "/services?track=makeup",
+  },
+];
+
 export const SIGNATURE_RITUALS: SignatureRitual[] = [
   {
     id: "keratin-repair",
@@ -79,6 +117,7 @@ export const SIGNATURE_RITUALS: SignatureRitual[] = [
 export const SERVICE_CATEGORIES: ServiceCategory[] = [
   {
     id: "hair-couture",
+    track: "salon",
     label: "Hair Couture & Colour",
     subtitle: "Tailored cuts, dimensional colour, and effortless editorial styling",
     image: "/images/hair-couture.jpg",
@@ -113,6 +152,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
   },
   {
     id: "hair-rituals",
+    track: "salon",
     label: "Nanoplastia & Hair Treatments",
     subtitle: "Restorative hair science for strength, hydration, and mirror shine",
     image: "/images/hair-styling.jpg",
@@ -147,6 +187,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
   },
   {
     id: "skin-rituals",
+    track: "salon",
     label: "Skin & Facial Treatments",
     subtitle: "Calming, glow-restoring therapies tailored for radiant skin",
     image: "/images/spa-care.jpg",
@@ -180,6 +221,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
   },
   {
     id: "bridal-makeup",
+    track: "makeup",
     label: "Bridal & Occasion Makeup",
     subtitle: "Timeless, camera-ready artistry for weddings, engagements & celebrations",
     image: "/images/bridal-studio.jpg",
@@ -213,6 +255,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
   },
   {
     id: "nails-essentials",
+    track: "salon",
     label: "Nails & Beauty Essentials",
     subtitle: "Polished finishing touches and everyday self-care in serene comfort",
     image: "/images/nails-care.jpg",

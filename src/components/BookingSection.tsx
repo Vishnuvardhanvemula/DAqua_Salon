@@ -1,6 +1,7 @@
 "use client";
 
-import { FormEvent, useState } from "react";
+import { FormEvent, useMemo, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { SALON_INFO, SERVICE_CATEGORIES } from "@/data/salon";
 import {
   ArrowUpRightIcon,
@@ -21,12 +22,35 @@ const TIME_SLOTS = [
 ];
 
 export function BookingSection() {
+  const searchParams = useSearchParams();
+  const preselectedService = searchParams.get("service");
+
+  const validServices = useMemo(() => {
+    const names = new Set<string>();
+    for (const cat of SERVICE_CATEGORIES) {
+      names.add(cat.label);
+      for (const item of cat.services) {
+        names.add(item.name);
+      }
+    }
+    return names;
+  }, []);
+
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
-  const [service, setService] = useState("Nanoplastia & Hair Treatments");
+  const [manualService, setManualService] = useState<string | null>(null);
   const [date, setDate] = useState("");
   const [timeSlot, setTimeSlot] = useState(TIME_SLOTS[0]);
   const [notes, setNotes] = useState("");
+
+  const hasValidPreselection = Boolean(
+    preselectedService && validServices.has(preselectedService)
+  );
+  const service =
+    manualService ??
+    (hasValidPreselection && preselectedService
+      ? preselectedService
+      : "Nanoplastia & Hair Treatments");
 
   function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -183,22 +207,40 @@ export function BookingSection() {
               </div>
 
               <div className="sm:col-span-2">
-                <label
-                  htmlFor="booking-service"
-                  className="block text-[11px] uppercase tracking-[0.18em] text-[#FAF8F5]/70"
-                >
-                  Service Category
-                </label>
+                <div className="flex items-center justify-between gap-2">
+                  <label
+                    htmlFor="booking-service"
+                    className="block text-[11px] uppercase tracking-[0.18em] text-[#FAF8F5]/70"
+                  >
+                    Service or Category
+                  </label>
+                  {hasValidPreselection && !manualService && (
+                    <span className="text-[10px] uppercase tracking-[0.18em] text-[#FAEA9A]">
+                      Selected from menu
+                    </span>
+                  )}
+                </div>
                 <select
                   id="booking-service"
                   value={service}
-                  onChange={(e) => setService(e.target.value)}
+                  onChange={(e) => setManualService(e.target.value)}
                   className="mt-2 w-full border border-white/15 bg-[#111111] px-4 py-3 text-sm text-[#FAF8F5] focus:border-[#BF994A] focus:outline-none"
                 >
+                  <optgroup label="Service Categories">
+                    {SERVICE_CATEGORIES.map((cat) => (
+                      <option key={cat.id} value={cat.label}>
+                        {cat.label}
+                      </option>
+                    ))}
+                  </optgroup>
                   {SERVICE_CATEGORIES.map((cat) => (
-                    <option key={cat.id} value={cat.label}>
-                      {cat.label}
-                    </option>
+                    <optgroup key={`${cat.id}-items`} label={cat.label}>
+                      {cat.services.map((item) => (
+                        <option key={item.name} value={item.name}>
+                          {item.name}
+                        </option>
+                      ))}
+                    </optgroup>
                   ))}
                 </select>
               </div>
