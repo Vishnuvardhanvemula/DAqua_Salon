@@ -6,24 +6,31 @@ import { Reveal } from "./Reveal";
 
 export function AboutAtelier() {
   return (
-    <section id="atelier" className="bg-[#FAF8F5] py-14 sm:py-24 lg:py-32">
-      <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-8 px-5 sm:gap-14 sm:px-8 lg:grid-cols-12 lg:gap-20">
-        <div className="lg:col-span-5">
-          <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F1EDE6] lg:aspect-[4/5]">
+    <section id="atelier" className="bg-[#FAF8F5] py-16 sm:py-24 lg:py-28">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 px-5 sm:px-8 lg:grid-cols-12 lg:gap-14">
+        {/* Team Group Portrait — 4:3 Landscape Frame Preserves All 10 Members */}
+        <div className="lg:col-span-6">
+          <div className="relative aspect-[4/3] w-full overflow-hidden border border-[#141414]/10 bg-[#F1EDE6]">
             <Image
-              src="/images/facial-ritual.jpg"
-              alt="Serene women's facial treatment at D's Aqua Beauty Salon"
+              src="/images/team-hero-v2.jpg"
+              alt="The D's Aqua Beauty Salon For Women studio team in Hennur, Bengaluru"
               fill
-              sizes="(max-width: 1024px) 100vw, 42vw"
-              className="object-cover"
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover object-center"
             />
           </div>
+          <p className="mt-3 text-[10px] uppercase tracking-[0.22em] text-[#5C574F]">
+            Our Hennur Studio Team · Dedicated Women&apos;s Hair &amp; Beauty
+            Specialists
+          </p>
         </div>
 
-        <Reveal delayMs={120} className="lg:col-span-7">
+        <Reveal delayMs={120} className="lg:col-span-6">
           <div className="flex items-center gap-3">
             <span className="h-px w-7 bg-[#BF994A]" />
-            <p className="eyebrow text-[#80622F]">The Salon Philosophy</p>
+            <p className="eyebrow text-[#80622F]">
+              The Salon &amp; Team Philosophy
+            </p>
           </div>
 
           <h2 className="font-editorial mt-4 text-4xl font-normal leading-[1.08] text-[#141414] sm:text-5xl">
@@ -32,11 +39,11 @@ export function AboutAtelier() {
             Elegance.
           </h2>
 
-          <p className="mt-7 max-w-xl text-sm leading-[1.9] text-[#5C574F] sm:text-base">
+          <p className="mt-6 max-w-xl text-sm leading-[1.9] text-[#5C574F] sm:text-base">
             At {SALON_INFO.name}, every visit begins with a quiet, one-on-one
-            consultation. We believe true luxury is never rushed—it lives in
-            silken, resilient hair and calm, luminous skin achieved through
-            gentle, high-grade formulations.
+            consultation. Our dedicated team of stylists and beauty specialists
+            believes true luxury is never rushed—it lives in silken, resilient
+            hair and calm, luminous skin.
           </p>
           <p className="mt-4 max-w-xl text-sm leading-[1.9] text-[#5C574F] sm:text-base">
             Located on the 1st Floor of Idhaya Complex on Hennur Bagalur Main
@@ -44,7 +51,7 @@ export function AboutAtelier() {
             Keratin repair, bespoke colour, soothing facials, and bridal artistry.
           </p>
 
-          <div className="mt-8 grid grid-cols-2 gap-6 border-t border-[#141414]/10 pt-7 text-xs text-[#5C574F] sm:mt-10 sm:flex sm:flex-wrap sm:items-center sm:gap-10 sm:pt-8">
+          <div className="mt-8 grid grid-cols-2 gap-6 border-t border-[#141414]/10 pt-7 text-xs text-[#5C574F] sm:flex sm:flex-wrap sm:items-center sm:gap-10 sm:pt-8">
             <div>
               <p className="font-editorial text-xl text-[#141414] sm:text-2xl">
                 Women Exclusive
@@ -63,7 +70,7 @@ export function AboutAtelier() {
             </div>
           </div>
 
-          <div className="mt-9">
+          <div className="mt-8">
             <Link
               href="/services"
               className="link-underline text-[11px] font-semibold uppercase tracking-[0.24em] text-[#141414] transition-colors hover:text-[#80622F]"
