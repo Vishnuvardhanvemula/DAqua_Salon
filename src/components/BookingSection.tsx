@@ -23,7 +23,7 @@ const TIME_SLOTS = [
 export function BookingSection() {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
-  const [service, setService] = useState("Hair Botox & Nanoplastia");
+  const [service, setService] = useState("Nanoplastia & Hair Treatments");
   const [date, setDate] = useState("");
   const [timeSlot, setTimeSlot] = useState(TIME_SLOTS[0]);
   const [notes, setNotes] = useState("");

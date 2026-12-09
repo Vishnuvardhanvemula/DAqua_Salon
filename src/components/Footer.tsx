@@ -9,13 +9,13 @@ export function Footer() {
       <footer className="border-t border-white/10 bg-[#0B0B0B] pb-24 pt-12 text-[#FAF8F5]/70 lg:pb-12">
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 px-5 sm:flex-row sm:items-center sm:px-8">
           <Link href="/" className="flex items-center gap-4 group">
-            <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full border border-[#BF994A]/40 bg-black p-0.5 transition-transform group-hover:scale-105">
+            <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full bg-black transition-transform group-hover:scale-105">
               <Image
-                src="/logo_BGremoved.png"
+                src="/images/logo_latest.jpeg"
                 alt={SALON_INFO.name}
                 fill
                 sizes="48px"
-                className="object-contain"
+                className="object-cover"
               />
             </div>
             <div>

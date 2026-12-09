@@ -17,31 +17,31 @@ const manrope = Manrope({
 
 export const metadata: Metadata = {
   title:
-    "D's Aqua Beauty Salon For Women | Hair Couture, Botox, Nanoplastia & Bridal Studio in Hennur, Bengaluru",
+    "D's Aqua Beauty Salon For Women | Hair Couture, Keratin, Nanoplastia & Bridal Studio in Hennur, Bengaluru",
   description:
-    "D's Aqua Beauty Salon For Women at Idhaya Complex, Hennur Bagalur Main Rd, Bengaluru. Bespoke Hair Botox, Nanoplastia, precision cuts, skin treatments, and bridal makeovers. Open Mon–Sun, 10:00 AM–8:00 PM.",
+    "D's Aqua Beauty Salon For Women at Idhaya Complex, Hennur Bagalur Main Rd, Bengaluru. Bespoke Keratin repair, Nanoplastia, precision cuts, skin treatments, and bridal makeovers. Open Mon–Sun, 10:00 AM–8:00 PM.",
   keywords: [
     "D's Aqua Beauty Salon For Women",
     "D's Aqua Salon Hennur",
-    "Hair Botox Hennur Bangalore",
+    "Keratin Treatment Hennur Bangalore",
     "Nanoplastia Kothanur Bengaluru",
     "Women Beauty Salon Geddalahalli",
     "Bridal Makeup Hennur Main Road",
   ],
   icons: {
-    icon: "/logo.jpg",
-    shortcut: "/logo.jpg",
-    apple: "/logo.jpg",
+    icon: "/images/logo_latest.jpeg",
+    shortcut: "/images/logo_latest.jpeg",
+    apple: "/images/logo_latest.jpeg",
   },
   openGraph: {
     title: "D's Aqua Beauty Salon For Women | Hennur, Bengaluru",
     description:
-      "Bespoke Hair Couture, Hair Botox, Nanoplastia, Skin Treatments & Bridal Makeovers at Idhaya Complex, Hennur Bagalur Main Rd, Bengaluru.",
+      "Bespoke Hair Couture, Keratin Repair, Nanoplastia, Skin Treatments & Bridal Makeovers at Idhaya Complex, Hennur Bagalur Main Rd, Bengaluru.",
     type: "website",
     locale: "en_IN",
     images: [
       {
-        url: "/logo.jpg",
+        url: "/images/logo_latest.jpeg",
         width: 800,
         height: 800,
         alt: "D's Aqua Beauty Salon For Women",
@@ -54,7 +54,7 @@ const salonJsonLd = {
   "@context": "https://schema.org",
   "@type": "BeautySalon",
   name: "D's Aqua Beauty Salon For Women",
-  image: "/logo.jpg",
+  image: "/images/logo_latest.jpeg",
   telephone: "+91 99000 85584",
   address: {
     "@type": "PostalAddress",

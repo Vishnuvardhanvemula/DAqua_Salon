@@ -40,8 +40,8 @@ export function AboutAtelier() {
           </p>
           <p className="mt-4 max-w-xl text-sm leading-[1.9] text-[#5C574F] sm:text-base">
             Located on the 1st Floor of Idhaya Complex on Hennur Bagalur Main
-            Road, our women-exclusive studio brings together Hair Botox,
-            Nanoplastia, bespoke colour, soothing facials, and bridal artistry.
+            Road, our women-exclusive studio brings together Nanoplastia,
+            Keratin repair, bespoke colour, soothing facials, and bridal artistry.
           </p>
 
           <div className="mt-8 grid grid-cols-2 gap-6 border-t border-[#141414]/10 pt-7 text-xs text-[#5C574F] sm:mt-10 sm:flex sm:flex-wrap sm:items-center sm:gap-10 sm:pt-8">

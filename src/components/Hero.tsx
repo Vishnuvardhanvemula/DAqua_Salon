@@ -20,8 +20,8 @@ export function Hero() {
           </h1>
 
           <p className="animate-fade-up-delay-2 mt-5 max-w-lg text-sm leading-relaxed text-[#FAF8F5]/75 sm:mt-6 sm:text-base">
-            {SALON_INFO.name} — an intimate sanctuary for Hair Botox,
-            Nanoplastia, bespoke colour, and timeless bridal artistry.
+            {SALON_INFO.name} — an intimate sanctuary for Nanoplastia,
+            Keratin repair, bespoke colour, and timeless bridal artistry.
           </p>
 
           <div className="animate-fade-up-delay-3 mt-8 flex flex-col items-start gap-5 sm:mt-10 sm:flex-row sm:flex-wrap sm:items-center sm:gap-7">

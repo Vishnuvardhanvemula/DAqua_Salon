@@ -37,13 +37,13 @@ export function Navbar() {
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between px-5 sm:px-8">
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="relative h-11 w-11 shrink-0 overflow-hidden rounded-full border border-[#BF994A]/40 bg-black/70 p-0.5 transition-transform duration-300 group-hover:scale-105">
+          <div className="relative h-11 w-11 shrink-0 overflow-hidden rounded-full bg-black transition-transform duration-300 group-hover:scale-105">
             <Image
-              src="/logo_BGremoved.png"
+              src="/images/logo_latest.jpeg"
               alt={SALON_INFO.name}
               fill
               sizes="44px"
-              className="object-contain"
+              className="object-cover"
               priority
             />
           </div>

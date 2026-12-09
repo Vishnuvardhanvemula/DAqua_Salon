@@ -47,9 +47,9 @@ export const SALON_INFO = {
 
 export const SIGNATURE_RITUALS: SignatureRitual[] = [
   {
-    id: "hair-botox",
+    id: "keratin-repair",
     eyebrow: "Signature Treatment 01",
-    title: "Hair Botox Restoration",
+    title: "Keratin Molecular Repair",
     subtitle: "Deep-conditioning molecular repair for silken, frizz-free movement",
     description:
       "An intensive, formaldehyde-free conditioning infusion designed to fill damaged hair fibres with collagen, amino acids, and nourishing lipids—restoring bounce, softness, and effortless manageability without flattening natural volume.",
@@ -113,12 +113,12 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
   },
   {
     id: "hair-rituals",
-    label: "Hair Botox & Nanoplastia",
+    label: "Nanoplastia & Hair Treatments",
     subtitle: "Restorative hair science for strength, hydration, and mirror shine",
     image: "/images/hair-styling.jpg",
     services: [
       {
-        name: "Hair Botox Therapy",
+        name: "Keratin Deep-Repair Therapy",
         description:
           "Intensive fibre-filling treatment that revives dry, frizzy, or chemically processed hair.",
         duration: "120–150 mins",
@@ -242,14 +242,14 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 
 export const FAQS: FaqItem[] = [
   {
-    question: "What is the difference between Hair Botox and Nanoplastia?",
+    question: "What is the difference between Keratin Repair and Nanoplastia?",
     answer:
-      "Hair Botox is a deep-conditioning molecular repair treatment ideal for dry, frizzy, or colour-damaged hair—it restores softness and shine while keeping natural movement. Nanoplastia is an organic amino-acid smoothing treatment best if you want sleek, straighter, humidity-proof hair for several months. Our stylists assess your hair texture in person before recommending the best fit.",
+      "Keratin Repair is a deep-conditioning molecular treatment ideal for dry, frizzy, or colour-damaged hair—it restores softness and shine while keeping natural movement. Nanoplastia is an organic amino-acid smoothing treatment best if you want sleek, straighter, humidity-proof hair for several months. Our stylists assess your hair texture in person before recommending the best fit.",
   },
   {
     question: "Do I need an appointment before visiting?",
     answer:
-      "Walk-ins are always welcome during our daily hours (10:00 AM–8:00 PM), though we recommend booking in advance via WhatsApp or phone (+91 99000 85584) for Hair Botox, Nanoplastia, and Bridal consultations so we can reserve dedicated time for you.",
+      "Walk-ins are always welcome during our daily hours (10:00 AM–8:00 PM), though we recommend booking in advance via WhatsApp or phone (+91 99000 85584) for Nanoplastia, Keratin, and Bridal consultations so we can reserve dedicated time for you.",
   },
   {
     question: "How early should I book my Bridal or Engagement makeup?",
@@ -266,9 +266,9 @@ export const FAQS: FaqItem[] = [
 export const TESTIMONIALS = [
   {
     quote:
-      "Did my Hair Botox here and my frizz completely disappeared without my hair feeling flat. The studio is calm, hygienic, and the stylists genuinely listen.",
+      "Did my Keratin repair here and my frizz completely disappeared without my hair feeling flat. The studio is calm, hygienic, and the stylists genuinely listen.",
     author: "Ananya R.",
-    service: "Hair Botox Treatment",
+    service: "Keratin Repair Treatment",
   },
   {
     quote:

@@ -68,7 +68,7 @@ export function FaqAndReviews() {
               <span className="italic text-[#80622F]">Questions</span>
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-[#5C574F]">
-              Everything you need to know before your Hair Botox, Nanoplastia,
+              Everything you need to know before your Nanoplastia, Keratin,
               or bridal appointment.
             </p>
           </div>

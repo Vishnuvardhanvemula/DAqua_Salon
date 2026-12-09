@@ -17,7 +17,7 @@ export function SignatureRituals() {
             <p className="eyebrow text-[#BF994A]">Signature Hair Science</p>
           </div>
           <h2 className="font-editorial mt-4 text-4xl font-normal sm:text-5xl">
-            Hair Botox &amp;{" "}
+            Keratin Repair &amp;{" "}
             <span className="italic text-[#FAEA9A]">Nanoplastia</span>
           </h2>
           <p className="mt-4 text-sm leading-relaxed text-[#FAF8F5]/70">
