@@ -5,6 +5,7 @@ import { Footer } from "@/components/Footer";
 import { ArrowUpRightIcon } from "@/components/Icons";
 import { Hero } from "@/components/Hero";
 import { Navbar } from "@/components/Navbar";
+import { MakeoverLookbook } from "@/components/MakeoverLookbook";
 import { SignatureRituals } from "@/components/SignatureRituals";
 
 export default function Home() {
@@ -15,6 +16,7 @@ export default function Home() {
         <Hero />
         <AboutAtelier />
         <SignatureRituals />
+        <MakeoverLookbook />
 
         {/* Quiet Gateway to Services & Booking */}
         <section className="border-b border-[#141414]/10 bg-[#F1EDE6] py-20 sm:py-24">

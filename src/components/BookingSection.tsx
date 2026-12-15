@@ -50,7 +50,7 @@ export function BookingSection() {
     manualService ??
     (hasValidPreselection && preselectedService
       ? preselectedService
-      : "Nanoplastia & Hair Treatments");
+      : "Hair Treatments & Smoothing");
 
   function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
