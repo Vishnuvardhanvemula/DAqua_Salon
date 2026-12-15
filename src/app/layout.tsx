@@ -66,7 +66,10 @@ const salonJsonLd = {
     addressCountry: "IN",
   },
   openingHours: "Mo-Su 10:00-20:00",
-  sameAs: ["https://www.instagram.com/d_aqua.salon/"],
+  sameAs: [
+    "https://www.instagram.com/d_aqua.salon/",
+    "https://www.instagram.com/divyamakeovers_",
+  ],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

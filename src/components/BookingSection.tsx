@@ -142,15 +142,26 @@ export function BookingSection() {
                 <p className="text-[11px] uppercase tracking-[0.2em] text-[#BF994A]">
                   Instagram
                 </p>
-                <a
-                  href={SALON_INFO.instagramUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-1 inline-flex items-center gap-1.5 text-[#FAF8F5]/85 hover:text-[#FAEA9A]"
-                >
-                  <span>{SALON_INFO.instagramHandle}</span>
-                  <ArrowUpRightIcon className="h-3.5 w-3.5" />
-                </a>
+                <div className="mt-1 flex flex-wrap items-center gap-x-5 gap-y-1.5">
+                  <a
+                    href={SALON_INFO.instagramUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-[#FAF8F5]/85 hover:text-[#FAEA9A]"
+                  >
+                    <span>{SALON_INFO.instagramHandle}</span>
+                    <ArrowUpRightIcon className="h-3.5 w-3.5" />
+                  </a>
+                  <a
+                    href={SALON_INFO.makeupInstagramUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-[#FAF8F5]/85 hover:text-[#FAEA9A]"
+                  >
+                    <span>{SALON_INFO.makeupInstagramHandle} (Makeovers)</span>
+                    <ArrowUpRightIcon className="h-3.5 w-3.5" />
+                  </a>
+                </div>
               </div>
             </div>
           </div>

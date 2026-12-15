@@ -8,8 +8,14 @@ import {
   PORTFOLIO_CATEGORIES,
   PortfolioCategory,
   PortfolioLook,
+  SALON_INFO,
 } from "@/data/salon";
-import { ArrowUpRightIcon, ChevronDownIcon, CloseIcon } from "./Icons";
+import {
+  ArrowUpRightIcon,
+  ChevronDownIcon,
+  CloseIcon,
+  InstagramIcon,
+} from "./Icons";
 
 interface MakeoverLookbookProps {
   compactHeader?: boolean;
@@ -80,13 +86,25 @@ export function MakeoverLookbook({ compactHeader = false }: MakeoverLookbookProp
             </p>
           </div>
 
-          <Link
-            href="/contact?service=Bridal%20Makeup"
-            className="link-underline inline-flex shrink-0 items-center gap-1.5 self-start text-[11px] font-semibold uppercase tracking-[0.22em] text-[#80622F] transition-colors hover:text-[#141414] lg:self-end"
-          >
-            <span>Book a Bridal Consultation</span>
-            <ArrowUpRightIcon className="h-3.5 w-3.5" />
-          </Link>
+          <div className="flex flex-wrap items-center gap-5 self-start lg:self-end">
+            <a
+              href={SALON_INFO.makeupInstagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#5C574F] transition-colors hover:text-[#141414]"
+            >
+              <InstagramIcon className="h-3.5 w-3.5 text-[#80622F]" />
+              <span>{SALON_INFO.makeupInstagramHandle}</span>
+              <ArrowUpRightIcon className="h-3 w-3" />
+            </a>
+            <Link
+              href="/contact?service=Bridal%20Makeup"
+              className="link-underline inline-flex shrink-0 items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#80622F] transition-colors hover:text-[#141414]"
+            >
+              <span>Book a Bridal Consultation</span>
+              <ArrowUpRightIcon className="h-3.5 w-3.5" />
+            </Link>
+          </div>
         </div>
 
         {/* Category Filter Tabs */}

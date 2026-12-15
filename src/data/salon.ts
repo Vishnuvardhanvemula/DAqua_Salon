@@ -73,6 +73,8 @@ export const SALON_INFO = {
   whatsappNumber: "919900085584",
   instagramHandle: "@d_aqua.salon",
   instagramUrl: "https://www.instagram.com/d_aqua.salon/",
+  makeupInstagramHandle: "@divyamakeovers_",
+  makeupInstagramUrl: "https://www.instagram.com/divyamakeovers_",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Idhaya+Complex+14+Hennur+Bagalur+Main+Rd+Geddalahalli+Kothanur+Bengaluru+560077",
 } as const;

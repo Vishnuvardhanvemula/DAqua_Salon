@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { SALON_INFO } from "@/data/salon";
-import { MessageCircleIcon, PhoneIcon } from "./Icons";
+import { InstagramIcon, MessageCircleIcon, PhoneIcon } from "./Icons";
 
 export function Footer() {
   return (
@@ -44,6 +44,26 @@ export function Footer() {
           </div>
 
           <div className="text-xs text-[#FAF8F5]/55 sm:text-right">
+            <div className="mb-2 flex flex-wrap items-center gap-4 sm:justify-end">
+              <a
+                href={SALON_INFO.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-[#FAF8F5]/75 hover:text-[#FAEA9A]"
+              >
+                <InstagramIcon className="h-3.5 w-3.5 text-[#BF994A]" />
+                <span>{SALON_INFO.instagramHandle}</span>
+              </a>
+              <a
+                href={SALON_INFO.makeupInstagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-[#FAF8F5]/75 hover:text-[#FAEA9A]"
+              >
+                <InstagramIcon className="h-3.5 w-3.5 text-[#BF994A]" />
+                <span>{SALON_INFO.makeupInstagramHandle}</span>
+              </a>
+            </div>
             <p>© 2026 {SALON_INFO.name}. All rights reserved.</p>
             <p className="mt-1">
               Hennur Bagalur Main Rd, Geddalahalli, Bengaluru 560077
