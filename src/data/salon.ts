@@ -97,7 +97,7 @@ export const TRACK_PILLARS: TrackPillar[] = [
     title: "Makeup Services",
     subtitle: "HD & airbrush bridal artistry, engagement glam & saree draping.",
     highlights: ["Signature Bridal", "Engagement Glam", "Saree Draping"],
-    image: "/images/portfolio/christian-bride-01.webp",
+    image: "/images/portfolio/bridal-traditional-01.webp",
     href: "/services?track=makeup",
   },
 ];
