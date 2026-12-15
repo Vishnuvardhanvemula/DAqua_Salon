@@ -12,7 +12,7 @@ export function AboutAtelier() {
         <div className="lg:col-span-6">
           <div className="relative aspect-[4/3] w-full overflow-hidden border border-[#141414]/10 bg-[#F1EDE6]">
             <Image
-              src="/images/team-hero-v2.jpg"
+              src="/images/team-studio.jpg"
               alt="The D's Aqua Beauty Salon For Women studio team in Hennur, Bengaluru"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
