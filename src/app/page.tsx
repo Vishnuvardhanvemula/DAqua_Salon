@@ -6,6 +6,7 @@ import { ArrowUpRightIcon } from "@/components/Icons";
 import { Hero } from "@/components/Hero";
 import { Navbar } from "@/components/Navbar";
 import { MakeoverLookbook } from "@/components/MakeoverLookbook";
+import { SalonTransformations } from "@/components/SalonTransformations";
 import { SignatureRituals } from "@/components/SignatureRituals";
 
 export default function Home() {
@@ -16,6 +17,7 @@ export default function Home() {
         <Hero />
         <AboutAtelier />
         <SignatureRituals />
+        <SalonTransformations />
         <MakeoverLookbook />
 
         {/* Quiet Gateway to Services & Booking */}

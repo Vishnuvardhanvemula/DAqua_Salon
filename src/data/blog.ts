@@ -42,7 +42,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "Finding the right ladies salon in Hennur is about comfortable personal care, clean hygiene, and tailored hair and beauty services.",
     readTime: "5 min read",
-    image: "/images/hair-couture.jpg",
+    image: "/images/WhatsApp Image 2026-12-16 at 9.22.23 PM (2).jpeg",
     intro: [
       "Finding the right ladies salon in Hennur, Bangalore, is about more than just choosing a place for a haircut. It is about finding a comfortable space where you can enjoy professional haircare, beauty services and personal grooming with attention to detail.",
       "Whether you are looking for a refreshing haircut, a relaxing hair wash, professional hair styling, a nourishing hair spa or skincare services, choosing a salon that understands your requirements makes all the difference.",
@@ -187,7 +187,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "Explore organic amino hair smoothing, professional hair spas, precision haircuts, and conditioning rituals tailored for your hair type in Hennur.",
     readTime: "5 min read",
-    image: "/images/hair-straightening.jpg",
+    image: "/images/WhatsApp Image 2026-12-16 at 9.23.45 PM.jpeg",
     intro: [
       "Looking for the best hair treatment salon in Hennur, Bangalore? Whether you want smoother-looking hair, better manageability, improved softness or a refreshing haircare experience, choosing the right salon service can make a difference to your haircare routine.",
       "Hair is exposed to everyday challenges such as pollution, heat styling, humidity and frequent washing. Maintaining its appearance requires the right combination of cleansing, conditioning and professional salon care.",
@@ -323,7 +323,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "How to choose the right salon facial for dry, oily, or combination skin and maintain a calm, consistent skincare routine.",
     readTime: "4 min read",
-    image: "/images/facial-ritual.jpg",
+    image: "/images/WhatsApp Image 2026-12-16 at 9.23.09 PM.jpeg",
     intro: [
       "Looking for the best beauty parlour in Hennur, Bangalore, for professional facial and skincare services? Taking care of your skin is an important part of your personal grooming routine.",
       "With changing weather, everyday pollution, sun exposure and busy schedules, your skin can benefit from a consistent care routine. Professional salon facials offer an opportunity to give your skin some extra attention while enjoying a relaxing beauty experience.",
@@ -415,7 +415,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "From layered cuts, U-cuts, and bobs to nourishing hair spas and occasion blow-dries—discover tailored hair styling in Hennur.",
     readTime: "5 min read",
-    image: "/images/hair-layered.jpg",
+    image: "/images/WhatsApp Image 2026-12-16 at 9.22.24 PM.jpeg",
     intro: [
       "Looking for a professional hair salon in Hennur, Bangalore, for a fresh haircut, relaxing hair spa or beautiful new hairstyle? Your hair plays an important role in your overall appearance, and choosing the right salon can make your grooming experience more enjoyable.",
       "Whether you want to maintain your regular hairstyle, try a new haircut, enjoy a refreshing hair wash or get professionally styled for a special occasion, D's Aqua Salon in Hennur is a local destination for women.",
@@ -516,7 +516,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "How to balance transparent pricing, hygiene, and quality salon care for your regular hair and beauty routine in Hennur.",
     readTime: "4 min read",
-    image: "/images/spa-care.jpg",
+    image: "/images/WhatsApp Image 2026-12-16 at 9.31.08 PM.jpeg",
     intro: [
       "Looking for an affordable ladies salon in Hennur, Bangalore, that offers professional haircare and beauty services? Finding a salon that combines convenience, quality services and reasonable pricing can make your regular grooming routine easier.",
       "Whether you need a haircut, hair wash, blow dry, hair spa, facial or professional hair-smoothing service, choosing the right salon helps you enjoy a comfortable beauty experience without unnecessary hassle.",
@@ -605,7 +605,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "Your all-in-one neighbourhood guide to haircare, facials, personal grooming, and planning your salon visit in North Bengaluru.",
     readTime: "6 min read",
-    image: "/images/hair-styling.jpg",
+    image: "/images/WhatsApp Image 2026-12-16 at 9.22.24 PM (1).jpeg",
     intro: [
       "Looking for a ladies salon near Hennur, Bangalore, that offers professional haircare, skincare and beauty services in one convenient location? Finding a salon that understands your personal grooming requirements can make maintaining your beauty routine much easier.",
       "From regular haircuts and refreshing hair spas to professional hair-smoothing services and facial care, D's Aqua Salon in Hennur, Bangalore, is a local destination for women looking to explore haircare, beauty and personal grooming services.",

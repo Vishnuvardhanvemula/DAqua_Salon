@@ -85,7 +85,7 @@ export const TRACK_PILLARS: TrackPillar[] = [
     title: "Salon Services",
     subtitle: "Hair smoothing, Keratin repair, precision cuts, facials & nail care.",
     highlights: ["Hair Couture & Colour", "Smoothing & Keratin", "Skin & Nails"],
-    image: "/images/hair-botox.jpg",
+    image: "/images/WhatsApp Image 2026-12-16 at 9.22.23 PM (2).jpeg",
     href: "/services?track=salon",
   },
   {
@@ -113,7 +113,7 @@ export const SIGNATURE_RITUALS: SignatureRitual[] = [
       "Repairs colour-treated, dry, or heat-stressed strands",
       "Delivers luminous shine and natural movement",
     ],
-    image: "/images/hair-layered.jpg",
+    image: "/images/WhatsApp Image 2026-12-16 at 9.22.23 PM.jpeg",
   },
   {
     id: "amino-smoothing",
@@ -127,7 +127,7 @@ export const SIGNATURE_RITUALS: SignatureRitual[] = [
       "Long-lasting sleekness with healthy, natural ends",
       "Cuts daily blow-dry and styling time in half",
     ],
-    image: "/images/hair-straightening.jpg",
+    image: "/images/WhatsApp Image 2026-12-16 at 9.23.45 PM.jpeg",
   },
 ];
 
@@ -137,7 +137,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     track: "salon",
     label: "Haircuts & Hairwash",
     subtitle: "Precision cuts, kids' trims, split-end care, and nourishing hairwashes",
-    image: "/images/hair-couture.jpg",
+    image: "/images/WhatsApp Image 2026-12-16 at 9.22.24 PM.jpeg",
     services: [
       {
         name: "Basic Trim",
@@ -203,7 +203,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     track: "salon",
     label: "Hairstyling",
     subtitle: "Blow-dries, curls, ironing, and sleek or voluminous occasion finishes",
-    image: "/images/hair-styling.jpg",
+    image: "/images/WhatsApp Image 2026-12-16 at 9.22.24 PM (1).jpeg",
     services: [
       {
         name: "Blow Dry Straight",
@@ -228,7 +228,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     track: "salon",
     label: "Hair Treatments & Smoothing",
     subtitle: "Restorative head massages, hydra spa therapy, smoothening, and perming",
-    image: "/images/hair-botox.jpg",
+    image: "/images/WhatsApp Image 2026-12-16 at 9.22.22 PM (1).jpeg",
     services: [
       {
         name: "Head Oil Massage with Steam",
@@ -259,7 +259,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     track: "salon",
     label: "Hair Colour & Henna",
     subtitle: "Salon Matrix & L'Oréal ammonia-free colour, highlights, and henna",
-    image: "/images/hair-straightening.jpg",
+    image: "/images/WhatsApp Image 2026-12-16 at 9.22.22 PM.jpeg",
     services: [
       {
         name: "Matrix — Root Touchup + Hairwash + Conditioning + Dry",
@@ -320,7 +320,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     track: "salon",
     label: "Facials & Skin Care",
     subtitle: "Basic cleanups, herbal facials, and advance galvanic facials with eye rejuvenation",
-    image: "/images/facial-ritual.jpg",
+    image: "/images/WhatsApp Image 2026-12-16 at 9.23.09 PM.jpeg",
     services: [
       {
         name: "Dark Circle — Undereye Treatment",
@@ -393,7 +393,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     track: "salon",
     label: "Bleach (Gold) & D-Tan",
     subtitle: "Gentle Gold Bleach and brightening D-Tan treatments for face and body",
-    image: "/images/spa-care.jpg",
+    image: "/images/WhatsApp Image 2026-12-16 at 9.22.23 PM (1).jpeg",
     services: [
       {
         name: "Face & Neck — Bleach / D-Tan",
@@ -434,7 +434,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     track: "salon",
     label: "Body Spa & Polishing",
     subtitle: "De-stress massages with hot towel, reflexology, and full-body polishing",
-    image: "/images/hair-layered.jpg",
+    image: "/images/WhatsApp Image 2026-12-16 at 9.31.08 PM.jpeg",
     services: [
       {
         name: "De-stress Neck to Back Massage with Hot Towel (20 mins)",
@@ -756,6 +756,114 @@ export const TESTIMONIALS = [
   },
 ];
 
+
+export interface SalonTransformation {
+  src: string;
+  alt: string;
+  label: string;
+  title: string;
+  orientation: "portrait" | "landscape" | "square";
+  bookingService: string;
+}
+
+export const SALON_TRANSFORMATIONS: SalonTransformation[] = [
+  {
+    src: "/images/WhatsApp Image 2026-12-16 at 9.23.45 PM.jpeg",
+    alt: "Before and after hair smoothing and keratin straightening transformation",
+    label: "Hair Smoothing · Before & After",
+    title: "Frizz-Free Mirror Gloss",
+    orientation: "landscape",
+    bookingService: "Hair Smoothening",
+  },
+  {
+    src: "/images/WhatsApp Image 2026-12-16 at 9.22.22 PM (1).jpeg",
+    alt: "Sleek, glossy straight hair after smoothing treatment at D's Aqua Salon",
+    label: "Smoothing · After Result",
+    title: "Silken Straight Finish",
+    orientation: "portrait",
+    bookingService: "Hair Smoothening",
+  },
+  {
+    src: "/images/WhatsApp Image 2026-12-16 at 9.22.23 PM.jpeg",
+    alt: "Before and after keratin hair straightening transformation in the salon",
+    label: "Keratin · Before & After",
+    title: "Keratin Molecular Repair",
+    orientation: "portrait",
+    bookingService: "Hair Spa — Hydra Therapy",
+  },
+  {
+    src: "/images/WhatsApp Image 2026-12-16 at 9.22.22 PM.jpeg",
+    alt: "Before and after dimensional balayage highlights and voluminous curls",
+    label: "Colour & Curls · Before & After",
+    title: "Dimensional Balayage Waves",
+    orientation: "square",
+    bookingService: "Highlights — Pre-lightening with Colour",
+  },
+  {
+    src: "/images/WhatsApp Image 2026-12-16 at 9.22.24 PM (1).jpeg",
+    alt: "Back view of glossy caramel balayage highlights with soft bouncy curls",
+    label: "Hairstyling & Colour",
+    title: "Caramel Highlights & Curls",
+    orientation: "square",
+    bookingService: "Curl Setting",
+  },
+  {
+    src: "/images/WhatsApp Image 2026-12-16 at 9.22.24 PM.jpeg",
+    alt: "Precision wet haircut and layering in progress at D's Aqua Salon",
+    label: "Precision Haircut",
+    title: "Custom Layered Shaping",
+    orientation: "portrait",
+    bookingService: "Advance Haircut + Hairwash + Blowdry",
+  },
+  {
+    src: "/images/WhatsApp Image 2026-12-16 at 9.22.23 PM (2).jpeg",
+    alt: "Stylist with happy client showcasing soft balayage waves in salon chair",
+    label: "Salon Experience",
+    title: "One-on-One Styling",
+    orientation: "portrait",
+    bookingService: "Advance Haircut + Blowdry",
+  },
+  {
+    src: "/images/WhatsApp Image 2026-12-16 at 9.23.09 PM.jpeg",
+    alt: "Aesthetician performing an advanced HydraFacial skin treatment",
+    label: "Skin & Facials",
+    title: "Advance Galvanic & Hydra Ritual",
+    orientation: "landscape",
+    bookingService: "Korean Glass Skin Facial + Eye Rejuvenation (Galvanic)",
+  },
+  {
+    src: "/images/WhatsApp Image 2026-12-16 at 9.22.23 PM (1).jpeg",
+    alt: "Before and after skin clarity and brightening facial transformation",
+    label: "Skin Clarity · Before & After",
+    title: "Radiant Skin Renewal",
+    orientation: "portrait",
+    bookingService: "Glow Cleanup",
+  },
+  {
+    src: "/images/WhatsApp Image 2026-12-16 at 9.31.08 PM.jpeg",
+    alt: "Therapist performing a soothing head oil and scalp massage in candlelit spa",
+    label: "Scalp & Spa Ritual",
+    title: "Relaxing Head Massage",
+    orientation: "landscape",
+    bookingService: "Head Oil Massage with Steam + Hairwash",
+  },
+  {
+    src: "/images/WhatsApp Image 2026-12-16 at 9.31.35 PM.jpeg",
+    alt: "Client enjoying a nourishing hair spa and conditioning lather at the wash basin",
+    label: "Hair Spa",
+    title: "Hydra Conditioning Wash",
+    orientation: "portrait",
+    bookingService: "Hair Spa — Hydra Therapy",
+  },
+  {
+    src: "/images/WhatsApp Image 2026-12-16 at 9.31.08 PM 2.jpeg",
+    alt: "Relaxing hair wash and warm water rinse at D's Aqua Salon",
+    label: "Hairwash & Care",
+    title: "Soothing Basin Rinse",
+    orientation: "portrait",
+    bookingService: "Hair Wash + Conditioning + Dry",
+  },
+];
 
 export const PORTFOLIO_CATEGORIES: { id: "all" | PortfolioCategory; label: string }[] = [
   { id: "all", label: "All Looks" },
