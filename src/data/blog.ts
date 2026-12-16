@@ -85,9 +85,9 @@ export const BLOG_POSTS: BlogPost[] = [
             ],
           },
           {
-            title: "Nanoplastia Hair Treatment",
+            title: "Organic Amino Hair Smoothing",
             paragraphs: [
-              "Women looking for smoother, more manageable hair can explore professional hair-smoothing options such as Nanoplastia. The suitability of this service depends on your hair type, existing hair condition and desired appearance. A consultation before choosing the service helps you understand the process, expected results and aftercare requirements.",
+              "Women looking for smoother, more manageable hair can explore professional hair-smoothing options such as organic amino smoothing. The suitability of this service depends on your hair type, existing hair condition and desired appearance. A consultation before choosing the service helps you understand the process, expected results and aftercare requirements.",
             ],
           },
           {
@@ -149,9 +149,9 @@ export const BLOG_POSTS: BlogPost[] = [
           "Customers can enquire with D's Aqua Salon about available hair spa options, service details and appointment availability.",
       },
       {
-        question: "Where can I get Nanoplastia hair treatment in Hennur?",
+        question: "Where can I get hair-smoothing treatment in Hennur?",
         answer:
-          "You can contact D's Aqua Salon in Hennur to enquire about Nanoplastia availability, suitability, pricing and aftercare.",
+          "You can contact D's Aqua Salon in Hennur to enquire about organic amino hair-smoothing availability, suitability, pricing and aftercare.",
       },
       {
         question: "Does D's Aqua Salon offer facial services?",
@@ -185,7 +185,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title:
       "Best Hair Treatments in Hennur, Bangalore – Discover Professional Haircare at D's Aqua Salon",
     excerpt:
-      "Explore Nanoplastia, professional hair spas, precision haircuts, and conditioning rituals tailored for your hair type in Hennur.",
+      "Explore organic amino hair smoothing, professional hair spas, precision haircuts, and conditioning rituals tailored for your hair type in Hennur.",
     readTime: "5 min read",
     image: "/images/hair-straightening.jpg",
     intro: [
@@ -212,9 +212,9 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Explore Professional Haircare Services at D's Aqua Salon",
         subsections: [
           {
-            title: "1. Nanoplastia Hair Treatment in Hennur",
+            title: "1. Organic Amino Hair Smoothing in Hennur",
             paragraphs: [
-              "Nanoplastia is a hair-smoothing service chosen by women looking for a smoother and more manageable hair appearance. It is particularly popular among customers who prefer a polished hairstyle and want to manage the appearance of frizz.",
+              "Organic amino smoothing is a hair-smoothing service chosen by women looking for a smoother and more manageable hair appearance. It is particularly popular among customers who prefer a polished hairstyle and want to manage the appearance of frizz.",
               "Before booking, discuss the following with your stylist:",
             ],
             bullets: [
@@ -275,9 +275,9 @@ export const BLOG_POSTS: BlogPost[] = [
           "D's Aqua Salon in Hennur is a salon where women can enquire about professional haircare, styling and conditioning services.",
       },
       {
-        question: "What is Nanoplastia hair treatment?",
+        question: "What is organic amino hair-smoothing treatment?",
         answer:
-          "Nanoplastia is a professional hair-smoothing service designed to improve the appearance and manageability of hair. Suitability and results vary depending on hair condition and the service process.",
+          "Organic amino smoothing is a professional hair-smoothing service designed to improve the appearance and manageability of hair. Suitability and results vary depending on hair condition and the service process.",
       },
       {
         question: "How often should I get a hair spa?",
@@ -308,7 +308,7 @@ export const BLOG_POSTS: BlogPost[] = [
     closing: {
       heading: "Book Your Haircare Appointment at D's Aqua Salon, Hennur",
       paragraphs: [
-        "Whether you are considering Nanoplastia, a professional hair spa, a fresh haircut or a hair-smoothing service, the first step is choosing an option suited to your hair and personal preferences.",
+        "Whether you are considering organic amino smoothing, a professional hair spa, a fresh haircut or a hair-smoothing service, the first step is choosing an option suited to your hair and personal preferences.",
       ],
       ctaLabel: "Explore Hair Treatments",
       ctaHref: "/services?track=salon",
@@ -579,7 +579,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         question: "Does the salon offer hair-smoothing services?",
         answer:
-          "You can enquire about Nanoplastia and other currently available hair-smoothing options at D's Aqua Salon.",
+          "You can enquire about organic amino smoothing and other currently available hair-smoothing options at D's Aqua Salon.",
       },
       {
         question: "How do I book an appointment at D's Aqua Salon?",
@@ -621,9 +621,9 @@ export const BLOG_POSTS: BlogPost[] = [
             ],
           },
           {
-            title: "Hair Spa, Conditioning & Nanoplastia",
+            title: "Hair Spa, Conditioning & Hair Smoothing",
             paragraphs: [
-              "A hair spa combines cleansing and conditioning with a relaxing salon experience. For smoother and more manageable-looking hair, you can enquire about Nanoplastia and consult your stylist on suitability, pricing, and aftercare.",
+              "A hair spa combines cleansing and conditioning with a relaxing salon experience. For smoother and more manageable-looking hair, you can enquire about our organic amino hair-smoothing service and consult your stylist on suitability, pricing, and aftercare.",
             ],
           },
         ],
@@ -656,9 +656,9 @@ export const BLOG_POSTS: BlogPost[] = [
           "You can contact D's Aqua Salon to enquire about its available hair spa services, pricing and appointment timings.",
       },
       {
-        question: "Where can I get Nanoplastia in Hennur?",
+        question: "Where can I get hair smoothing in Hennur?",
         answer:
-          "Contact D's Aqua Salon to check Nanoplastia service availability, suitability, pricing and aftercare information.",
+          "Contact D's Aqua Salon to check organic amino hair-smoothing service availability, suitability, pricing and aftercare information.",
       },
       {
         question: "Where can I get a facial in Hennur?",

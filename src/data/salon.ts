@@ -15,7 +15,6 @@ export interface ServiceItem {
   name: string;
   description: string;
   duration?: string;
-  price?: string;
   tag?: string;
   group?: string;
 }
@@ -75,8 +74,7 @@ export const SALON_INFO = {
   instagramUrl: "https://www.instagram.com/d_aqua.salon/",
   makeupInstagramHandle: "@divyamakeovers_",
   makeupInstagramUrl: "https://www.instagram.com/divyamakeovers_",
-  mapsUrl:
-    "https://www.google.com/maps/search/?api=1&query=Idhaya+Complex+14+Hennur+Bagalur+Main+Rd+Geddalahalli+Kothanur+Bengaluru+560077",
+  mapsUrl: "https://share.google/TI0sgoLPAaS8lnG7N",
 } as const;
 
 export const TRACK_PILLARS: TrackPillar[] = [
@@ -85,8 +83,8 @@ export const TRACK_PILLARS: TrackPillar[] = [
     index: "01",
     eyebrow: "Hair · Skin · Nails",
     title: "Salon Services",
-    subtitle: "Nanoplastia, Keratin repair, precision cuts, facials & nail care.",
-    highlights: ["Hair Couture & Colour", "Nanoplastia & Keratin", "Skin & Nails"],
+    subtitle: "Hair smoothing, Keratin repair, precision cuts, facials & nail care.",
+    highlights: ["Hair Couture & Colour", "Smoothing & Keratin", "Skin & Nails"],
     image: "/images/hair-botox.jpg",
     href: "/services?track=salon",
   },
@@ -118,12 +116,12 @@ export const SIGNATURE_RITUALS: SignatureRitual[] = [
     image: "/images/hair-layered.jpg",
   },
   {
-    id: "nanoplastia",
+    id: "amino-smoothing",
     eyebrow: "Signature Treatment 02",
-    title: "Nanoplastia Smoothing",
+    title: "Organic Amino Smoothing",
     subtitle: "Next-generation organic amino smoothing with mirror-like gloss",
     description:
-      "A gentle, aldehyde-free smoothing treatment powered by organic amino acids and botanical extracts. Nanoplastia aligns the hair cuticle from within, leaving unruly or wavy hair sleek, supple, and radiant for months.",
+      "A gentle, aldehyde-free smoothing treatment powered by organic amino acids and botanical extracts. This smoothing ritual aligns the hair cuticle from within, leaving unruly or wavy hair sleek, supple, and radiant for months.",
     benefits: [
       "100% gentle formula—no harsh fumes or heavy stiffness",
       "Long-lasting sleekness with healthy, natural ends",
@@ -145,71 +143,58 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
         name: "Basic Trim",
         group: "Haircuts",
         description: "Neat length maintenance trim to keep ends even and healthy.",
-        price: "₹200",
       },
       {
         name: "Basic Haircut (Straight | U Cut | V Cut)",
         description: "Classic straight, U-shaped, or V-shaped haircut tailored to your hair length.",
-        price: "₹350",
         tag: "Popular",
       },
       {
         name: "Advance Haircut Trim (up to 1 inch)",
         description: "Structured shaping trim up to 1 inch to refresh layers and silhouette.",
-        price: "₹500",
       },
       {
         name: "Advance Haircut + Blowdry",
         description: "Customized layered or textured haircut finished with a smooth salon blow-dry.",
-        price: "₹650–₹750",
       },
       {
         name: "Advance Haircut + Hairwash + Blowdry",
         description: "Complete cut experience with cleansing wash, conditioning, and styled blow-dry.",
-        price: "₹850",
         tag: "Signature",
       },
       {
         name: "Front Layer",
         description: "Face-framing front layers to soften features and add movement.",
-        price: "₹200",
       },
       {
         name: "Front Fringe",
         description: "Precision bangs or fringe shaping tailored to your face structure.",
-        price: "₹150",
       },
       {
         name: "Split Removal",
         description: "Targeted split-end dusting along the lengths without sacrificing overall length.",
-        price: "₹350*",
       },
       {
         name: "Baby Haircut (Below 8 Years — Short Haircut)",
         group: "Baby Haircuts",
         description: "Gentle, comfortable short haircut for children under 8 years.",
-        price: "₹150",
       },
       {
         name: "Baby Re-styling Haircut",
         description: "Fresh style cut and shaping for kids.",
-        price: "₹250*",
       },
       {
         name: "Hair Wash + Conditioning + Dry",
         group: "Hairwash",
         description: "Refreshing scalp cleanse, deep conditioning, and natural dry.",
-        price: "₹250",
       },
       {
         name: "Henna Hairwash",
         description: "Gentle herbal rinse to cleanse henna application thoroughly.",
-        price: "₹300",
       },
       {
         name: "Prewash Before Colour",
         description: "Clarifying pre-colour wash to prepare hair for even colour uptake.",
-        price: "₹100",
       },
     ],
   },
@@ -223,22 +208,18 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
       {
         name: "Blow Dry Straight",
         description: "Smooth, bouncy salon blowout tailored by hair length.",
-        price: "S ₹300 · M ₹500 · L ₹600 · XL ₹650 onwards",
       },
       {
         name: "Curl Setting",
         description: "Soft waves or defined curls set for long-lasting volume and hold.",
-        price: "S ₹350 · M ₹600 · L ₹650 · XL ₹700 onwards",
       },
       {
         name: "Ironing",
         description: "Sleek, pin-straight thermal styling with heat protection.",
-        price: "S ₹350 · M ₹600 · L ₹650 · XL ₹700 onwards",
       },
       {
         name: "Tong Curling",
         description: "Structured tong curls for events, parties, and festive occasions.",
-        price: "₹600 onwards",
       },
     ],
   },
@@ -252,29 +233,24 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
       {
         name: "Head Oil Massage with Steam",
         description: "Relaxing warm oil scalp massage followed by steam infusion for nourishment.",
-        price: "₹500",
       },
       {
         name: "Head Oil Massage with Steam + Hairwash",
         description: "Nourishing oil massage and steam therapy finished with a refreshing hairwash.",
-        price: "₹750",
         tag: "Popular",
       },
       {
         name: "Hair Spa — Hydra Therapy",
         description: "Intensive hydration hair spa to restore softness, shine, and manageability.",
-        price: "M ₹1,500 · L ₹1,800 · XL ₹2,000 onwards",
       },
       {
         name: "Hair Smoothening",
         description: "Long-lasting frizz control and sleek, straight texture across hair lengths.",
-        price: "S ₹3,500 · M ₹5,500 · L ₹7,500 · XL ₹8,500 onwards",
         tag: "Signature",
       },
       {
         name: "Perming",
         description: "Custom curl or wave perming for lasting texture and natural-looking bounce.",
-        price: "₹3,500 onwards",
       },
     ],
   },
@@ -289,65 +265,53 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
         name: "Matrix — Root Touchup + Hairwash + Conditioning + Dry",
         group: "Salon Colour & Highlights",
         description: "Seamless root coverage using Matrix colour, completed with wash and dry.",
-        price: "₹950",
       },
       {
         name: "L'Oréal (Ammonia Free) — Root Touchup + Hairwash + Conditioning + Dry",
         description: "Gentle ammonia-free L'Oréal root touch-up with wash, conditioning, and dry.",
-        price: "₹1,200",
         tag: "Popular",
       },
       {
         name: "Matrix — Global Colour + Root Touchup + Hairwash + Conditioning + Dry",
         description: "Full-length Matrix colour and root touch-up with wash, conditioning, and dry.",
-        price: "S ₹1,500 · M ₹1,800 · L ₹2,000 · XL ₹2,500 onwards",
       },
       {
         name: "L'Oréal (Ammonia Free) — Global Colour + Root Touchup + Hairwash + Conditioning + Dry",
         description: "Full-length ammonia-free L'Oréal colour and root touch-up with wash and dry.",
-        price: "S ₹1,800 · M ₹2,000 · L ₹2,500 · XL ₹3,000 onwards",
         tag: "Signature",
       },
       {
         name: "Salon Henna Global",
         description: "Full-length natural salon henna application for rich tone and conditioning.",
-        price: "₹600 onwards",
       },
       {
         name: "Highlights — Pre-lightening",
         description: "Precision per-streak pre-lightening for dimensional ribbons.",
-        price: "₹200 per streak",
       },
       {
         name: "Highlights — Pre-lightening with Colour",
         description: "Pre-lightening followed by custom tonal colour per streak.",
-        price: "₹250 per streak",
       },
       {
         name: "Non-Salon Colour — Root Touchup",
         group: "Non-Salon Colour & Henna",
         description: "Application service for client-provided root colour.",
-        price: "₹350",
       },
       {
         name: "Non-Salon Colour — Root Touchup with Hairwash + Conditioner + Dry",
         description: "Client-provided root colour application with wash, conditioning, and dry.",
-        price: "₹600",
       },
       {
         name: "Non-Salon Colour — Global Colour with Hairwash + Conditioner + Dry",
         description: "Client-provided global colour application with wash, conditioning, and dry.",
-        price: "₹1,000",
       },
       {
         name: "Non-Salon Henna — Root Touchup",
         description: "Application service for client-provided henna on roots.",
-        price: "₹300",
       },
       {
         name: "Non-Salon Henna — Global Application",
         description: "Full-length application service for client-provided henna.",
-        price: "₹500",
       },
     ],
   },
@@ -363,76 +327,64 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
         group: "Facial — Basic",
         description: "Targeted soothing therapy to brighten and refresh tired under-eyes.",
         duration: "30 mins",
-        price: "₹500",
       },
       {
         name: "Glow Cleanup",
         description: "Essential deep pore cleansing and hydration for a fresh, clear complexion.",
         duration: "30 mins",
-        price: "₹600",
       },
       {
         name: "Face Massage",
         description: "Relaxing lymphatic and pressure-point facial massage to boost circulation.",
         duration: "30 mins",
-        price: "₹600",
       },
       {
         name: "Herbal Facial",
         description: "Gentle botanical facial to calm, balance, and nourish skin.",
         duration: "45 mins",
-        price: "₹900",
       },
       {
         name: "Insta Glow Facial",
         description: "Quick radiance-boosting facial ideal before outings and events.",
         duration: "45 mins",
-        price: "₹1,000",
       },
       {
         name: "Bio Organic Facial",
         description: "Organic skin-reviving ritual for soft, hydrated, glowing skin.",
         duration: "45 mins",
-        price: "₹1,200",
       },
       {
         name: "Protein Facial + Eye Rejuvenation (Galvanic)",
         group: "Advance Facial with Galvanic",
         description: "For dehydrated or dull skin. Includes facial & back massage with hot towel.",
         duration: "1 hr",
-        price: "₹1,500 / ₹1,750",
       },
       {
         name: "Korean Glass Skin Facial + Eye Rejuvenation (Galvanic)",
         description: "For all skin types. Includes facial with lower neck, back, hand, and half legs massage with hot towel.",
         duration: "1 hr 15 mins",
-        price: "₹2,000 / ₹2,250",
         tag: "Bestseller",
       },
       {
         name: "Aroma Fruit Facial + Eye Rejuvenation (Galvanic)",
         description: "For all skin types. Includes facial with lower neck, back, hand, and half legs massage with hot towel.",
         duration: "1 hr 30 mins",
-        price: "₹1,800 / ₹2,000",
       },
       {
         name: "Shahnaz Gold Radiance Facial + Eye Rejuvenation (Galvanic)",
         description: "For all skin types. Includes facial with lower neck, back, hand, and half legs massage with hot towel.",
         duration: "1 hr 30 mins",
-        price: "₹2,500 / ₹2,750",
         tag: "Signature",
       },
       {
         name: "Diamond Whitening Facial + Eye Rejuvenation (Galvanic)",
         description: "For all skin types. Includes facial with lower neck, back, hand, and half legs massage with hot towel.",
         duration: "1 hr 30 mins",
-        price: "₹3,000",
       },
       {
         name: "Skin Miracle Facial + Eye Rejuvenation (Galvanic)",
         description: "For all skin types. Includes facial with lower neck, back, hand, and half legs massage with hot towel.",
         duration: "1 hr 30 mins",
-        price: "₹3,500",
       },
     ],
   },
@@ -446,42 +398,34 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
       {
         name: "Face & Neck — Bleach / D-Tan",
         description: "Even-toning Gold Bleach or brightening D-Tan for face and neck.",
-        price: "Gold Bleach ₹450 · D-Tan ₹500",
       },
       {
         name: "Face + Neck + Front Blouseline — Bleach / D-Tan",
         description: "Complete upper-body glow coverage for ethnic and bridal wear.",
-        price: "Gold Bleach ₹600 · D-Tan ₹650",
       },
       {
         name: "Half Back — Bleach / D-Tan",
         description: "Targeted brightening care for upper or lower back.",
-        price: "Gold Bleach ₹400 · D-Tan ₹500",
       },
       {
         name: "Full Back — Bleach / D-Tan",
         description: "Full back Gold Bleach or D-Tan for smooth, even-toned skin.",
-        price: "Gold Bleach ₹600 · D-Tan ₹800",
       },
       {
         name: "Full Arms — Bleach / D-Tan",
         description: "Tan removal and brightening treatment for full arms.",
-        price: "Gold Bleach ₹700 · D-Tan ₹800",
       },
       {
         name: "Full Legs — Bleach / D-Tan",
         description: "Full-leg Gold Bleach or D-Tan for radiant, uniform tone.",
-        price: "Gold Bleach ₹800 · D-Tan ₹1,000",
       },
       {
         name: "Feet — Bleach / D-Tan",
         description: "Focused brightening and tan removal for feet.",
-        price: "Gold Bleach ₹300 · D-Tan ₹300",
       },
       {
         name: "Dark Underarms Treatment — Bleach / D-Tan",
         description: "Gentle underarm brightening with Gold Bleach or D-Tan care.",
-        price: "Gold Bleach ₹300 · D-Tan ₹500",
       },
     ],
   },
@@ -497,60 +441,50 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
         group: "Body Spa Treatments",
         description: "Focused tension-relief massage from neck to back with warm towel finish.",
         duration: "20 mins",
-        price: "₹600",
       },
       {
         name: "De-stress Neck to Back Massage with Hot Towel (30 mins)",
         description: "Extended neck-to-back relaxation massage with soothing hot towel therapy.",
         duration: "30 mins",
-        price: "₹800",
       },
       {
         name: "Body Massage with Hot Towel (1 hr)",
         description: "Full-body restorative massage with hot towel compress.",
         duration: "1 hr",
-        price: "₹1,800",
       },
       {
         name: "Body Massage with Hot Towel (1 hr 15 mins)",
         description: "Extended full-body relaxation massage with hot towel finish.",
         duration: "1 hr 15 mins",
-        price: "₹2,000",
         tag: "Popular",
       },
       {
         name: "Hand Reflexology with Hot Towel",
         description: "Calming pressure-point hand massage finished with a warm towel.",
         duration: "30 mins",
-        price: "₹500",
       },
       {
         name: "Half Leg Reflexology with Hot Towel",
         description: "Reviving lower-leg and foot reflexology with hot towel wrap.",
         duration: "30 mins",
-        price: "₹600",
       },
       {
         name: "Full Leg Reflexology with Hot Towel",
         description: "Deeply relaxing full-leg reflexology with warm towel therapy.",
         duration: "30 mins",
-        price: "₹800",
       },
       {
         name: "Body Polishing — Full Arms",
         group: "Body Polishing",
         description: "Exfoliating polish to smooth and brighten full arms.",
-        price: "₹600",
       },
       {
         name: "Body Polishing — Back to Waist",
         description: "Smoothing exfoliation and glow polish for back to waist.",
-        price: "₹800",
       },
       {
         name: "Body Polishing — Full Body",
         description: "Head-to-toe exfoliating body polish for silky, luminous skin.",
-        price: "₹2,500",
         tag: "Signature",
       },
     ],
@@ -566,65 +500,53 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
         name: "Regular Manicure / Pedicure",
         group: "Hands & Feet (Manicure & Pedicure)",
         description: "Classic nail shaping, cuticle care, soak, massage, and polish.",
-        price: "Manicure ₹400 · Pedicure ₹600",
       },
       {
         name: "Spa - Milk Manicure / Pedicure",
         description: "Nourishing milk-infused spa soak, scrub, massage, and polish.",
-        price: "Manicure ₹450 · Pedicure ₹700",
       },
       {
         name: "Chocolate Manicure / Pedicure",
         description: "Rich chocolate exfoliation and hydrating massage ritual.",
-        price: "Manicure ₹500 · Pedicure ₹750",
       },
       {
         name: "Jelly Manicure / Pedicure",
         description: "Cushioning warm jelly soak to soften skin and soothe tired hands or feet.",
-        price: "Manicure ₹550 · Pedicure ₹850",
       },
       {
         name: "Icecream Manicure / Pedicure",
         description: "Indulgent spa manicure or pedicure ritual for deep hydration and glow.",
-        price: "Manicure ₹800 · Pedicure ₹1,200",
         tag: "Signature",
       },
       {
         name: "Cleanup (Cut & File)",
         description: "Quick nail trim, shaping, and buffing.",
-        price: "Manicure ₹100",
       },
       {
         name: "Nail Polish",
         description: "Classic nail lacquer application.",
-        price: "Manicure ₹50",
       },
       {
         name: "Gel Polish",
         group: "Nail Luxury",
         description: "High-gloss, chip-resistant UV gel colour.",
-        price: "₹399*",
         tag: "Popular",
       },
       {
         name: "Gel Polish Removal",
         description: "Gentle soak-off gel removal protecting the natural nail plate.",
-        price: "₹199",
       },
       {
         name: "Gel Polish Removal + Re-Application",
         description: "Safe removal of existing gel polish followed by a fresh gel colour set.",
-        price: "₹549*",
       },
       {
         name: "Nail Extension",
         description: "Custom-shaped nail extensions for added length and elegance.",
-        price: "₹1,000*",
       },
       {
         name: "Acrylic Extension",
         description: "Durable sculpted acrylic extensions tailored to your preferred shape.",
-        price: "₹2,500*",
       },
     ],
   },
@@ -639,130 +561,105 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
         name: "Threading — Eyebrows",
         group: "Threading",
         description: "Clean, face-flattering brow shaping.",
-        price: "₹50",
       },
       {
         name: "Threading — Forehead",
         description: "Quick, precise forehead hair removal.",
-        price: "₹50",
       },
       {
         name: "Threading — Upperlip",
         description: "Gentle upper-lip threading.",
-        price: "₹40",
       },
       {
         name: "Threading — Lowerlip",
         description: "Gentle lower-lip threading.",
-        price: "₹30",
       },
       {
         name: "Threading — Chin",
         description: "Clean chin threading.",
-        price: "₹50",
       },
       {
         name: "Threading — Neck",
         description: "Fine hair removal along the neck.",
-        price: "₹50",
       },
       {
         name: "Threading — Full Face",
         description: "Complete facial threading for smooth, even skin.",
-        price: "₹500",
       },
       {
         name: "Threading — Sides",
         description: "Sideburn and cheek-side threading.",
-        price: "₹100*",
       },
       {
         name: "Face Waxing (Brazilian) — Full Face",
         group: "Face Waxing — Brazilian",
         description: "Gentle Brazilian peel-off wax for the full face.",
-        price: "₹600",
       },
       {
         name: "Face Waxing (Brazilian) — Upperlip",
         description: "Smooth Brazilian wax for upper lip.",
-        price: "₹50",
       },
       {
         name: "Face Waxing (Brazilian) — Lowerlip",
         description: "Smooth Brazilian wax for lower lip.",
-        price: "₹50",
       },
       {
         name: "Face Waxing (Brazilian) — Chin",
         description: "Gentle Brazilian wax for chin.",
-        price: "₹60",
       },
       {
         name: "Face Waxing (Brazilian) — Neck",
         description: "Gentle Brazilian wax for neck.",
-        price: "₹130",
       },
       {
         name: "Face Waxing (Brazilian) — Forehead",
         description: "Gentle Brazilian wax for forehead.",
-        price: "₹100",
       },
       {
         name: "Face Waxing (Brazilian) — Sides",
         description: "Gentle Brazilian wax for facial sides.",
-        price: "₹200*",
       },
       {
         name: "Body Waxing — Underarms",
         group: "Body Waxing (Honey | Premium)",
         description: "Hygienic underarm waxing in Honey or Premium wax.",
-        price: "Honey ₹150 · Premium ₹200",
       },
       {
         name: "Body Waxing — Full Arms",
         description: "Smooth full-arm waxing in Honey or Premium wax.",
-        price: "Honey ₹350 · Premium ₹450",
       },
       {
         name: "Body Waxing — 3/4 Arms",
         description: "Three-quarter arm waxing in Honey or Premium wax.",
-        price: "Honey ₹300 · Premium ₹400",
       },
       {
         name: "Body Waxing — Full Legs",
         description: "Full-leg waxing in Honey or Premium wax.",
-        price: "Honey ₹500 · Premium ₹850",
       },
       {
         name: "Body Waxing — 3/4 Legs",
         description: "Three-quarter leg waxing in Honey or Premium wax.",
-        price: "Honey ₹450 · Premium ₹650",
       },
       {
         name: "Body Waxing — Half Legs",
         description: "Half-leg waxing in Honey or Premium wax.",
-        price: "Honey ₹400 · Premium ₹550",
       },
       {
         name: "Body Waxing — Midriff",
         description: "Gentle midriff waxing in Honey or Premium wax.",
-        price: "Honey ₹250 · Premium ₹350",
       },
       {
         name: "Body Waxing — Back to Waist",
         description: "Back-to-waist waxing in Honey or Premium wax.",
-        price: "Honey ₹450 · Premium ₹600",
       },
       {
         name: "Body Waxing — Full Body",
         description: "Complete full-body waxing in Honey or Premium wax.",
-        price: "Honey ₹2,000 · Premium ₹2,500",
         tag: "Popular",
       },
       {
         name: "Bikini Wax — Brazilian",
         description: "Hygienic Brazilian bikini wax for sensitive skin.",
-        price: "₹1,000 onwards",
       },
     ],
   },
@@ -776,49 +673,40 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
       {
         name: "Saree Draping (with Pleat Ironing)",
         description: "Crisp pleat ironing and precision saree draping for weddings and events.",
-        price: "₹600",
       },
       {
         name: "Saree Pre-pleating with Packing",
         description: "Ready-to-wear saree pre-pleating and neat box/travel packing.",
-        price: "₹400",
       },
       {
         name: "Hairstyle Basic",
         description: "Clean, classic bun, braid, or half-up hairstyle for occasions.",
-        price: "₹800*",
       },
       {
         name: "Advance Hairstyle",
         description: "Detailed bridal or editorial updo, textured waves, and floral setting.",
-        price: "₹1,000*",
       },
       {
         name: "Party Makeup",
         description: "Camera-ready party and guest makeup tailored to your outfit.",
-        price: "₹1,500*",
       },
       {
         name: "Party Makeup + Hairstyle",
         description: "Complete party look with makeup and coordinated hairstyling.",
-        price: "₹2,500*",
         tag: "Popular",
       },
       {
         name: "Engagement Makeover",
         description: "Luminous engagement and reception makeover with hairstyling and draping.",
-        price: "₹8,000*",
       },
       {
         name: "Bridal Makeup",
         description: "Signature long-wear bridal makeover crafted for wedding photography and comfort.",
-        price: "₹10,000*",
         tag: "Bridal",
       },
       {
         name: "Trial Makeup",
         description: "Pre-event consultation and makeup trial to finalize your bridal look.",
-        price: "₹2,000*",
       },
     ],
   },
@@ -826,14 +714,14 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 
 export const FAQS: FaqItem[] = [
   {
-    question: "What is the difference between Keratin Repair and Nanoplastia?",
+    question: "What is the difference between Keratin Repair and Amino Smoothing?",
     answer:
-      "Keratin Repair is a deep-conditioning molecular treatment ideal for dry, frizzy, or colour-damaged hair—it restores softness and shine while keeping natural movement. Nanoplastia is an organic amino-acid smoothing treatment best if you want sleek, straighter, humidity-proof hair for several months. Our stylists assess your hair texture in person before recommending the best fit.",
+      "Keratin Repair is a deep-conditioning molecular treatment ideal for dry, frizzy, or colour-damaged hair—it restores softness and shine while keeping natural movement. Organic Amino Smoothing is a botanical amino-acid smoothing treatment best if you want sleek, straighter, humidity-proof hair for several months. Our stylists assess your hair texture in person before recommending the best fit.",
   },
   {
     question: "Do I need an appointment before visiting?",
     answer:
-      "Walk-ins are always welcome during our daily hours (10:00 AM–8:00 PM), though we recommend booking in advance via WhatsApp or phone (+91 99000 85584) for Nanoplastia, Keratin, and Bridal consultations so we can reserve dedicated time for you.",
+      "Walk-ins are always welcome during our daily hours (10:00 AM–8:00 PM), though we recommend booking in advance via WhatsApp or phone (+91 99000 85584) for Amino Smoothing, Keratin, and Bridal consultations so we can reserve dedicated time for you.",
   },
   {
     question: "How early should I book my Bridal or Engagement makeup?",
@@ -862,9 +750,9 @@ export const TESTIMONIALS = [
   },
   {
     quote:
-      "My go-to women's salon on Hennur Main Road for facials and Nanoplastia. Calm atmosphere, punctual appointments, and transparent consultation.",
+      "My go-to women's salon on Hennur Main Road for facials and hair smoothing. Calm atmosphere, punctual appointments, and transparent consultation.",
     author: "Priya S.",
-    service: "Nanoplastia & Facial",
+    service: "Amino Smoothing & Facial",
   },
 ];
 

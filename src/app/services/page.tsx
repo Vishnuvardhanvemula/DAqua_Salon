@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title:
     "Services | D's Aqua Beauty Salon For Women, Hennur Bengaluru",
   description:
-    "Explore Hair Couture, Keratin Repair, Nanoplastia, Skin & Facial Treatments, Bridal Makeup, and Nail Care at D's Aqua Beauty Salon For Women in Hennur, Bengaluru.",
+    "Explore Hair Couture, Keratin Repair, Organic Amino Smoothing, Skin & Facial Treatments, Bridal Makeup, and Nail Care at D's Aqua Beauty Salon For Women in Hennur, Bengaluru.",
 };
 
 export default function ServicesPage() {

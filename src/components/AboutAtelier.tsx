@@ -47,7 +47,7 @@ export function AboutAtelier() {
           </p>
           <p className="mt-4 max-w-xl text-sm leading-[1.9] text-[#5C574F] sm:text-base">
             Located on the 1st Floor of Idhaya Complex on Hennur Bagalur Main
-            Road, our women-exclusive studio brings together Nanoplastia,
+            Road, our women-exclusive studio brings together organic amino smoothing,
             Keratin repair, bespoke colour, soothing facials, and bridal artistry.
           </p>
 

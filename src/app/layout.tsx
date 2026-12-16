@@ -17,14 +17,14 @@ const manrope = Manrope({
 
 export const metadata: Metadata = {
   title:
-    "D's Aqua Beauty Salon For Women | Hair Couture, Keratin, Nanoplastia & Bridal Studio in Hennur, Bengaluru",
+    "D's Aqua Beauty Salon For Women | Hair Couture, Keratin, Hair Smoothing & Bridal Studio in Hennur, Bengaluru",
   description:
-    "D's Aqua Beauty Salon For Women at Idhaya Complex, Hennur Bagalur Main Rd, Bengaluru. Bespoke Keratin repair, Nanoplastia, precision cuts, skin treatments, and bridal makeovers. Open Mon–Sun, 10:00 AM–8:00 PM.",
+    "D's Aqua Beauty Salon For Women at Idhaya Complex, Hennur Bagalur Main Rd, Bengaluru. Bespoke Keratin repair, organic amino hair smoothing, precision cuts, skin treatments, and bridal makeovers. Open Mon–Sun, 10:00 AM–8:00 PM.",
   keywords: [
     "D's Aqua Beauty Salon For Women",
     "D's Aqua Salon Hennur",
     "Keratin Treatment Hennur Bangalore",
-    "Nanoplastia Kothanur Bengaluru",
+    "Hair Smoothing Kothanur Bengaluru",
     "Women Beauty Salon Geddalahalli",
     "Bridal Makeup Hennur Main Road",
   ],
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "D's Aqua Beauty Salon For Women | Hennur, Bengaluru",
     description:
-      "Bespoke Hair Couture, Keratin Repair, Nanoplastia, Skin Treatments & Bridal Makeovers at Idhaya Complex, Hennur Bagalur Main Rd, Bengaluru.",
+      "Bespoke Hair Couture, Keratin Repair, Organic Amino Smoothing, Skin Treatments & Bridal Makeovers at Idhaya Complex, Hennur Bagalur Main Rd, Bengaluru.",
     type: "website",
     locale: "en_IN",
     images: [

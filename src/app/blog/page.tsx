@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title:
     "Journal & Beauty Guides | D's Aqua Beauty Salon For Women, Hennur Bengaluru",
   description:
-    "Read expert guides on Nanoplastia, hair spas, haircuts, facials, and choosing the best ladies salon in Hennur, Bengaluru.",
+    "Read expert guides on hair smoothing, hair spas, haircuts, facials, and choosing the best ladies salon in Hennur, Bengaluru.",
 };
 
 export default function BlogIndexPage() {
@@ -32,7 +32,7 @@ export default function BlogIndexPage() {
               <span className="italic text-[#FAEA9A]">Salon Guides</span>
             </h1>
             <p className="mt-4 max-w-xl text-sm leading-relaxed text-[#FAF8F5]/70 sm:text-base">
-              Thoughtful guides on Nanoplastia, hair spas, facials, and
+              Thoughtful guides on hair smoothing, hair spas, facials, and
               everyday self-care at our Hennur, Bengaluru studio.
             </p>
           </div>

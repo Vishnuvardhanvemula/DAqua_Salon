@@ -16,10 +16,6 @@ const TRACK_TABS: { id: TrackFilter; label: string; index?: string }[] = [
   { id: "makeup", index: "02", label: "Makeup Services" },
 ];
 
-function isLongTierPrice(price?: string): boolean {
-  return Boolean(price && price.includes("·") && price.length > 30);
-}
-
 export function ServicesMenu() {
   const searchParams = useSearchParams();
   const router = useRouter();
@@ -225,89 +221,60 @@ export function ServicesMenu() {
               </div>
 
               <div className="border-t border-b border-[#141414]/10 lg:mt-8">
-                {category.services.map((service, idx) => {
-                  const longTier = isLongTierPrice(service.price);
-                  const tierParts = longTier
-                    ? service.price!.split(" · ")
-                    : null;
-
-                  return (
-                    <div key={service.name}>
-                      {service.group && (
-                        <div
-                          className={`flex items-center gap-2.5 bg-[#F1EDE6]/75 px-3 py-2 text-[10px] font-semibold uppercase tracking-[0.22em] text-[#80622F] ${
-                            idx > 0 ? "border-t border-[#141414]/10" : ""
-                          }`}
-                        >
-                          <span className="h-px w-4 bg-[#BF994A]" />
-                          <span>{service.group}</span>
-                        </div>
-                      )}
-
+                {category.services.map((service, idx) => (
+                  <div key={service.name}>
+                    {service.group && (
                       <div
-                        className={`group py-5 transition-colors duration-300 hover:bg-[#F1EDE6]/55 sm:px-3 ${
-                          idx > 0 && !service.group
-                            ? "border-t border-[#141414]/10"
-                            : ""
-                        } ${service.group ? "border-t border-[#141414]/10" : ""}`}
+                        className={`flex items-center gap-2.5 bg-[#F1EDE6]/75 px-3 py-2 text-[10px] font-semibold uppercase tracking-[0.22em] text-[#80622F] ${
+                          idx > 0 ? "border-t border-[#141414]/10" : ""
+                        }`}
                       >
-                        <div className="flex flex-col gap-1.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
-                          <div className="flex flex-wrap items-center gap-2.5">
-                            <h3 className="font-editorial text-xl font-normal text-[#141414] sm:text-[1.35rem]">
-                              {service.name}
-                            </h3>
-                            {service.tag && (
-                              <span className="border border-[#BF994A]/45 bg-[#BF994A]/10 px-2 py-0.5 text-[9px] font-semibold uppercase tracking-[0.18em] text-[#80622F]">
-                                {service.tag}
-                              </span>
-                            )}
-                          </div>
+                        <span className="h-px w-4 bg-[#BF994A]" />
+                        <span>{service.group}</span>
+                      </div>
+                    )}
 
-                          {(!longTier || service.duration) && (
-                            <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1 sm:shrink-0 sm:justify-end sm:text-right">
-                              {!longTier && service.price && (
-                                <span className="text-sm font-medium text-[#141414]">
-                                  {service.price}
-                                </span>
-                              )}
-                              {service.duration && (
-                                <span className="text-xs tracking-wider text-[#5C574F]">
-                                  {service.duration}
-                                </span>
-                              )}
-                            </div>
+                    <div
+                      className={`group py-5 transition-colors duration-300 hover:bg-[#F1EDE6]/55 sm:px-3 ${
+                        idx > 0 && !service.group
+                          ? "border-t border-[#141414]/10"
+                          : ""
+                      } ${service.group ? "border-t border-[#141414]/10" : ""}`}
+                    >
+                      <div className="flex flex-col gap-1.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
+                        <div className="flex flex-wrap items-center gap-2.5">
+                          <h3 className="font-editorial text-xl font-normal text-[#141414] sm:text-[1.35rem]">
+                            {service.name}
+                          </h3>
+                          {service.tag && (
+                            <span className="border border-[#BF994A]/45 bg-[#BF994A]/10 px-2 py-0.5 text-[9px] font-semibold uppercase tracking-[0.18em] text-[#80622F]">
+                              {service.tag}
+                            </span>
                           )}
                         </div>
 
-                        {tierParts && (
-                          <div className="mt-2.5 flex flex-wrap gap-2">
-                            {tierParts.map((part) => (
-                              <span
-                                key={part}
-                                className="border border-[#141414]/12 bg-[#F1EDE6]/80 px-2.5 py-1 text-xs font-medium text-[#141414]"
-                              >
-                                {part}
-                              </span>
-                            ))}
-                          </div>
+                        {service.duration && (
+                          <span className="shrink-0 text-xs tracking-wider text-[#5C574F]">
+                            {service.duration}
+                          </span>
                         )}
+                      </div>
 
-                        <div className="mt-2 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between sm:gap-6">
-                          <p className="max-w-2xl text-sm leading-relaxed text-[#5C574F]">
-                            {service.description}
-                          </p>
-                          <Link
-                            href={`/contact?service=${encodeURIComponent(service.name)}`}
-                            className="inline-flex shrink-0 items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#80622F] transition-colors hover:text-[#141414]"
-                          >
-                            <span>Book</span>
-                            <ArrowUpRightIcon className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                          </Link>
-                        </div>
+                      <div className="mt-2 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between sm:gap-6">
+                        <p className="max-w-2xl text-sm leading-relaxed text-[#5C574F]">
+                          {service.description}
+                        </p>
+                        <Link
+                          href={`/contact?service=${encodeURIComponent(service.name)}`}
+                          className="inline-flex shrink-0 items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#80622F] transition-colors hover:text-[#141414]"
+                        >
+                          <span>Book</span>
+                          <ArrowUpRightIcon className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                        </Link>
                       </div>
                     </div>
-                  );
-                })}
+                  </div>
+                ))}
               </div>
 
               <div className="mt-8 lg:hidden">
@@ -323,10 +290,6 @@ export function ServicesMenu() {
           </div>
         ))}
 
-        <div className="py-8 text-xs text-[#5C574F]">
-          * Prices marked with an asterisk or &ldquo;onwards&rdquo; may vary
-          depending on hair length (S / M / L / XL), density, or customisation.
-        </div>
       </div>
 
       {(activeTrack === "makeup" || effectiveCategory === "bridal-makeover") && (

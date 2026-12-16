@@ -18,7 +18,7 @@ export function SignatureRituals() {
           </div>
           <h2 className="font-editorial mt-4 text-4xl font-normal sm:text-5xl">
             Keratin Repair &amp;{" "}
-            <span className="italic text-[#FAEA9A]">Nanoplastia</span>
+            <span className="italic text-[#FAEA9A]">Amino Smoothing</span>
           </h2>
           <p className="mt-4 text-sm leading-relaxed text-[#FAF8F5]/70">
             Two restorative philosophies crafted to quiet frizz, rebuild
